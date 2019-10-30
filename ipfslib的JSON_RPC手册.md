@@ -36,12 +36,12 @@
     * [jt_removeData](#jt_removeData)
     * [jt_uploadData](#jt_uploadData)
     * [jt_downloadData](#jt_downloadData)
-    * [jt_clearData](#jt_clearData)     TODO
+    * [jt_clearData](#jt_clearData)    
     * [jt_encryptData](#jt_encryptData) TODO
     * [jt_decryptData](#jt_decryptData)	TODO
     * [jt_uploadFile](#jt_uploadFile)
     * [jt_downloadFile](#jt_downloadFile)
-    * [jt_clearFile](#jt_clearFile)     TODO
+    * [jt_clearFile](#jt_clearFile)   
     * [jt_encryptFile](#jt_encryptFile) TODO
     * [jt_decryptFile](#jt_decryptFile)	TODO	
     * [jt_subscribe](#jt_subscribe)
@@ -1973,6 +1973,36 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_downloadData","params":["A4F6
 
 ***
 
+#### <a name="jt_clearData"></a>jt_clearData 清除上传的数据
+
+清除上传的数据
+
+##### Parameters 参数
+
+1. `ARRAY` - 数据Hash的数组
+
+##### Returns 返回值
+
+无
+
+##### Example 例子
+
+```js
+// Request 请求
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_clearData","params":["A4F6FEFB87AAEA5FF83D3671130C51F7F23E73612430C53EE116526275C9BE47",
+		"00A3A563873C2CBE4AE003ED09B74BDCD91A32DA1C93FB24E05BD5DBC9CB6680"],"id":1}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": null,
+  "status": "success"
+}
+```
+
+***
+
 #### <a name="jt_uploadFile"></a>jt_uploadFile 上传文件
 
 上传文件至数据缓存区，并返回数据的Hash256, 可以在<a href="#jt_createToken">jt_createToken</a>中的file类型使用
@@ -2039,6 +2069,36 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_downloadFile","params":["FED6
 
 // Result 结果
 Think.pdf文件
+```
+
+***
+
+#### <a name="jt_clearFile"></a>jt_clearFile 清除上传的文件
+
+清除上传的文件
+
+##### Parameters 参数
+
+1. `ARRAY` - 文件Hash的数组
+
+##### Returns 返回值
+
+无
+
+##### Example 例子
+
+```js
+// Request 请求
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_clearData","params":["A4F6FEFB87AAEA5FF83D3671130C51F7F23E73612430C53EE116526275C9BE47",
+		"00A3A563873C2CBE4AE003ED09B74BDCD91A32DA1C93FB24E05BD5DBC9CB6680"],"id":1}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": null,
+  "status": "success"
+}
 ```
 
 ***
