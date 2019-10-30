@@ -1,5 +1,6 @@
 - [JSON RPC API](#json-rpc-api)
   - [JSON-RPC methods](#json-rpc-methods)
+    * [jt_createWallet](#jt_createWallet)
     * [jt_createAccount](#jt_createAccount)
     * [jt_getAccount](#jt_getAccount)
     * [jt_syncing](#jt_syncing)
@@ -50,6 +51,44 @@
   - [Token属性数据类型示例](#token_item_type_example)
 
 ## <a name="json-rpc-api"><a name="json-rpc-methods"></a>JSON RPC API Reference
+
+#### <a name="jt_createWallet"></a>jt_createWallet 随机创建一个帐户并返回（因私钥会在网络上明文传输，建议仅测试环境或本机使用）
+
+返回给定地址的帐户地址及私钥
+
+##### Parameters 参数
+
+元
+
+```js
+params: []
+```
+
+##### Returns 返回值
+
+`OBJECT` - 创建的帐户的地址及私钥
+
+
+##### Example 例子
+```js
+// Request 请求
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_createWallet","params":[],"id":1}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+  "id":1,
+  "jsonrpc":"2.0",
+  "result":[
+    {
+      address": "jEKQpmjkgEmpHtr3J9GoTtYYaWdNcV1VRn",
+      "secret": "shL9cid25m1mbqssNa31n7S1dTk1P"
+    }
+  ],
+  "status":"success"
+}
+```
+
+***
 
 #### <a name="jt_createAccount"></a>jt_createAccount 在服务器端创建一个帐户
 
