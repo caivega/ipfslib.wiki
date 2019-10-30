@@ -1,7 +1,7 @@
 - [JSON RPC API](#json-rpc-api)
   - [JSON-RPC methods](#json-rpc-methods)
-    * [jt_createAccount](#jt_createAccount) TODO
-    * [jt_getAccount](#jt_getAccount)       TODO
+    * [jt_createAccount](#jt_createAccount)
+    * [jt_getAccount](#jt_getAccount)
     * [jt_syncing](#jt_syncing)
     * [jt_blockNumber](#jt_blockNumber)
     * [jt_getBalance](#jt_getBalance)
@@ -50,6 +50,93 @@
   - [Token属性数据类型示例](#token_item_type_example)
 
 ## <a name="json-rpc-api"><a name="json-rpc-methods"></a>JSON RPC API Reference
+
+***
+
+#### <a name="jt_createAccount"></a>jt_createAccount 在服务器端创建一个帐户
+
+返回给定地址的帐户地址，昵称及帐户类型
+
+##### Parameters 参数
+
+1. `STRING` - 所要创建的帐户的昵称
+
+```js
+params: [
+   "test",
+]
+```
+
+##### Returns 返回值
+
+`OBJECT` - 创建的帐户的地址，昵称及类型
+
+
+##### Example 例子
+```js
+// Request 请求
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_createAccount","params":["test"],"id":1}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+  "id":1,
+  "jsonrpc":"2.0",
+  "result":[
+    {
+      "address": "jfrF6GSAUmSJk8XtdQxBGjhRVxDsfTjMYk",
+      "nickname": "test",
+      "type": "ECDSA"
+    }
+  ],
+  "status":"success"
+}
+```
+
+***
+
+#### <a name="jt_getAccount"></a>jt_getAccount 获取帐户信息
+
+返回给定地址的帐户信息
+
+##### Parameters 参数
+
+1. `DATA` - 所要查询余额的地址或昵称
+2. `QUANTITY|TAG` - 区块编号, 区块哈希, 或者是字符串 `"validated"`, `"current"`, `"closed"`中的一个, 详见 [default block parameter](#the-default-block-parameter)
+
+```js
+params: [
+   "j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E",
+]
+```
+
+##### Returns 返回值
+
+`OBJECT` - 当前帐户信息
+
+
+##### Example 例子
+```js
+// Request 请求
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getAccount","params":["j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E", "validated"],"id":1}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+  "id":1,
+  "jsonrpc":"2.0",
+  "result":
+  {
+    "ledger_index": 0,
+    "account_data":{
+    "LedgerEntryType": "AccountRoot",
+    "Account": "j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E",
+    "Sequence": 28,
+    "Balance": "97999599999728"
+  }
+},
+  "status":"success"
+}
+```
+
 ***
 
 #### <a name="jt_syncing"></a>jt_syncing 同步
