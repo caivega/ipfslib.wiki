@@ -105,7 +105,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_createAccount","params":["tes
 
 ```js
 params: [
-   "j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E",
+   "j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E"
 ]
 ```
 
