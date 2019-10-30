@@ -1,5 +1,7 @@
 - [JSON RPC API](#json-rpc-api)
   - [JSON-RPC methods](#json-rpc-methods)
+    * [jt_createAccount](#jt_createAccount) TODO
+    * [jt_getAccount](#jt_getAccount)       TODO
     * [jt_syncing](#jt_syncing)
     * [jt_blockNumber](#jt_blockNumber)
     * [jt_getBalance](#jt_getBalance)
@@ -30,11 +32,17 @@
     * [jt_getTokenCount](#jt_getTokenCount)
     * [jt_getTokenInfoByHash](#jt_getTokenInfoByHash)
     * [jt_createData](#jt_createData)
-    * [jt_removeData](#jt_removeData)	
+    * [jt_removeData](#jt_removeData)
     * [jt_uploadData](#jt_uploadData)
     * [jt_downloadData](#jt_downloadData)
+    * [jt_clearData](#jt_clearData)     TODO
+    * [jt_encryptData](#jt_encryptData) TODO
+    * [jt_decryptData](#jt_decryptData)	TODO
     * [jt_uploadFile](#jt_uploadFile)
-    * [jt_downloadFile](#jt_downloadFile)	
+    * [jt_downloadFile](#jt_downloadFile)
+    * [jt_clearFile](#jt_clearFile)     TODO
+    * [jt_encryptFile](#jt_encryptFile) TODO
+    * [jt_decryptFile](#jt_decryptFile)	TODO	
     * [jt_subscribe](#jt_subscribe)
     * [jt_unsubscribe](#jt_unsubscribe)
   - [JSON RPC API Reference](#json-rpc-api-reference) 
