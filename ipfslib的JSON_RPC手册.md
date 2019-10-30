@@ -51,8 +51,6 @@
 
 ## <a name="json-rpc-api"><a name="json-rpc-methods"></a>JSON RPC API Reference
 
-***
-
 #### <a name="jt_createAccount"></a>jt_createAccount 在服务器端创建一个帐户
 
 返回给定地址的帐户地址，昵称及帐户类型
@@ -63,7 +61,7 @@
 
 ```js
 params: [
-   "test",
+   "test"
 ]
 ```
 
