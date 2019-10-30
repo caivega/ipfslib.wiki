@@ -37,13 +37,13 @@
     * [jt_uploadData](#jt_uploadData)
     * [jt_downloadData](#jt_downloadData)
     * [jt_clearData](#jt_clearData)    
-    * [jt_encryptData](#jt_encryptData) TODO
-    * [jt_decryptData](#jt_decryptData)	TODO
+    * [jt_encryptData](#jt_encryptData)
+    * [jt_decryptData](#jt_decryptData)
     * [jt_uploadFile](#jt_uploadFile)
     * [jt_downloadFile](#jt_downloadFile)
     * [jt_clearFile](#jt_clearFile)   
-    * [jt_encryptFile](#jt_encryptFile) TODO
-    * [jt_decryptFile](#jt_decryptFile)	TODO	
+    * [jt_encryptFile](#jt_encryptFile)
+    * [jt_decryptFile](#jt_decryptFile)	
     * [jt_subscribe](#jt_subscribe)
     * [jt_unsubscribe](#jt_unsubscribe)
   - [JSON RPC API Reference](#json-rpc-api-reference) 
@@ -2003,6 +2003,87 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_clearData","params":["A4F6FEF
 
 ***
 
+#### <a name="jt_encryptData"></a>jt_encryptData 加密并上传数据
+
+加密并上传数据
+
+##### Parameters 参数
+
+1. `OBJECT` - 交易对象
+  - `address`: `ADDRESS` - 使用的加密密钥帐户的地址
+  - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患
+  - `data`: `HEX` - 十六进制的字符串
+
+ ```js
+ ["646DB9E90DF8D6F31F0F04DE6A99F4F31A11712A544BBEA3DBEDFD7A7EF4F05B9C2D61D2CB28A9E8185BF6C898568E25A68CA7800A2BBAF00A02337F3DB7FD48"]
+ ```
+
+##### Returns 返回值
+
+返回对应的数据Hash及长度
+
+##### Example 例子
+
+```js
+// Request 请求
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_encryptData","params":[{"address": "test","data": "A4F6FEFB87AAEA5FF83D3671130C51F7F23E73612430C53EE116526275C9BE47"}],"id":1}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": [
+[
+"8A51F877304471821CD0DF4E50FDE5FDDA8A26CF9DDBCBC4B999E11C62FC7464"
+],
+[
+166
+]
+],
+  "status": "success"
+}
+```
+
+***
+
+#### <a name="jt_decryptData"></a>jt_decryptData 数据解密
+
+数据解密
+
+##### Parameters 参数
+
+1. `OBJECT` - 交易对象
+  - `address`: `ADDRESS` - 使用的加密密钥帐户的地址
+  - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患
+  - `data`: `HASH` - 数据Hash
+
+ ```js
+ ["9C2D61D2CB28A9E8185BF6C898568E25A68CA7800A2BBAF00A02337F3DB7FD48"]
+ ```
+
+##### Returns 返回值
+
+返回对应数据内容的十六进制字符串
+
+##### Example 例子
+
+```js
+// Request 请求
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_decryptData","params":[{"address": "test","data": "A4F6FEFB87AAEA5FF83D3671130C51F7F23E73612430C53EE116526275C9BE47"}],"id":1}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": [
+"646DB9E90DF8D6F31F0F04DE6A99F4F31A11712A544BBEA3DBEDFD7A7EF4F05B9C2D61D2CB28A9E8185BF6C898568E25A68CA7800A2BBAF00A02337F3DB7FD48"
+],
+  "status": "success"
+}
+```
+
+***
+
 #### <a name="jt_uploadFile"></a>jt_uploadFile 上传文件
 
 上传文件至数据缓存区，并返回数据的Hash256, 可以在<a href="#jt_createToken">jt_createToken</a>中的file类型使用
@@ -2097,6 +2178,87 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_clearData","params":["A4F6FEF
   "id": 1,
   "jsonrpc": "2.0",
   "result": null,
+  "status": "success"
+}
+```
+
+***
+
+#### <a name="jt_encryptFile"></a>jt_encryptFile 加密已上传的文件
+
+加密已上传的文件
+
+##### Parameters 参数
+
+1. `OBJECT` - 交易对象
+  - `address`: `ADDRESS` - 使用的加密密钥帐户的地址
+  - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患
+  - `data`: `HASH` - 已经上传的文件Hash
+
+ ```js
+ ["9C2D61D2CB28A9E8185BF6C898568E25A68CA7800A2BBAF00A02337F3DB7FD48"]
+ ```
+
+##### Returns 返回值
+
+返回对应的加密的文件的Hash及长度
+
+##### Example 例子
+
+```js
+// Request 请求
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_encryptFile","params":[{"address": "test","data": "A4F6FEFB87AAEA5FF83D3671130C51F7F23E73612430C53EE116526275C9BE47"}],"id":1}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": [
+[
+"83CC3694AFF833C13BDEF8E6EDB0792D3DA71CDB8A0A25C1500C1FD6FF55B915"
+],
+[
+526150
+]
+],
+  "status": "success"
+}
+```
+
+***
+
+#### <a name="jt_decryptFile"></a>jt_decryptFile 文件解密
+
+文件解密
+
+##### Parameters 参数
+
+1. `OBJECT` - 交易对象
+  - `address`: `ADDRESS` - 使用的加密密钥帐户的地址
+  - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患
+  - `data`: `HASH` - 数据Hash
+
+ ```js
+ ["9C2D61D2CB28A9E8185BF6C898568E25A68CA7800A2BBAF00A02337F3DB7FD48"]
+ ```
+
+##### Returns 返回值
+
+返回对应数据内容的十六进制字符串
+
+##### Example 例子
+
+```js
+// Request 请求
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_decryptFile","params":[{"address": "test","data": "A4F6FEFB87AAEA5FF83D3671130C51F7F23E73612430C53EE116526275C9BE47"}],"id":1}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": [
+"646DB9E90DF8D6F31F0F04DE6A99F4F31A11712A544BBEA3DBEDFD7A7EF4F05B9C2D61D2CB28A9E8185BF6C898568E25A68CA7800A2BBAF00A02337F3DB7FD48"
+],
   "status": "success"
 }
 ```
