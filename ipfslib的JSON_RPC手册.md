@@ -27,7 +27,9 @@
     * [jt_transferToken](#jt_transferToken)
     * [jt_ownerOf](#jt_ownerOf)
     * [jt_tokensOf](#jt_tokensOf)
-    * [jt_getDataByTransactionHash](#jt_getDataByTransactionHash)
+    * [jt_getTransactionWithDataByHash](#jt_getTransactionWithDataByHash)
+    * [jt_getTransactionWithDataByBlockHashAndIndex](#jt_getTransactionWithDataByBlockHashAndIndex)
+    * [jt_getTransactionWithDataByBlockNumberAndIndex](#jt_getTransactionWithDataByBlockNumberAndIndex)
     * [jt_getTokenByHash](#jt_getTokenByHash)
     * [jt_getTokenByIndex](#jt_getTokenByIndex)
     * [jt_getTokenCount](#jt_getTokenCount)
@@ -1531,7 +1533,7 @@ curl -X POST --data '{
 
 ***
 
-#### <a name="jt_getDataByTransactionHash"></a> jt_getDataByTransactionHash 通过Transaction的哈希查询data的具体信息
+#### <a name="jt_getTransactionWithDataByHash"></a> jt_getTransactionWithDataByHash 通过Transaction的哈希查询data的具体信息
 
 查询data(包括token）的具体信息
 
@@ -1555,6 +1557,138 @@ curl -X POST --data '{
 	"jsonrpc":"2.0",
 	"method":"jt_getDataByTransactionHash",
 	"params":["C0CA0215D1530B2A138FB069DB4B9593F2A6D8F98087EA12959A51DF05ADD03D"],
+	"id":1
+}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+    "id": 1,
+    "jsonrpc": "2.0",
+    "result": {
+    "type":"jt_createToken",
+    "data":{
+        "Hash": "C0CA0215D1530B2A138FB069DB4B9593F2A6D8F98087EA12959A51DF05ADD03D",
+        "Id":"857DDB5EBFEBE2A92DB38D95E6F7649AD846D61F249AB7AE81D9EDD890C07041",
+        "Index":2,
+        "Info": "1414C09094153EAE9C1D3FB255EEDC7090167DD461F413BCA1DD5C9706283A5A",
+        "Items": [
+            {
+                "Name": "code",
+                "Value": "001"
+            },
+            {
+                "Name": "quality",
+                "Value": "99.99999%"
+            },
+            {
+                "Name": "weight",
+                "Value": "10"
+            }
+        ],
+        "Parent":"857DDB5EBFEBE2A92DB38D95E6F7649AD846D61F249AB7AE81D9EDD890C07041",
+        "TokenURI": "http://www.jingtum.com"
+    }
+    },
+    "status": "success"
+}
+```
+
+***
+
+#### <a name="jt_getTransactionWithDataByBlockHashAndIndex"></a> jt_getTransactionWithDataByBlockHashAndIndex 根据区块哈希和索引查询data的具体信息
+
+查询data(包括token）的具体信息
+
+##### Parameters 参数
+
+1. `DATA`, 32 Bytes - 区块哈希.
+2. `QUANTITY` - 交易索引.
+
+```js
+params: [
+   "3B98F9DB9BA4A91A140C5ACC8E6FAA01746408938E89F7D1963AEB257228DBBA",
+   "0"
+]
+```
+
+##### Returns 返回值
+
+`type` - 类型，有jt_createInfo, jt_createToken与jt_transferToken
+`data` - data的详细信息
+
+##### Example 例子
+```js
+// Request 请求
+curl -X POST --data '{
+	"jsonrpc":"2.0",
+	"method":"jt_getTransactionWithDataByBlockHashAndIndex",
+	"params":["C0CA0215D1530B2A138FB069DB4B9593F2A6D8F98087EA12959A51DF05ADD03D", "0"],
+	"id":1
+}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+    "id": 1,
+    "jsonrpc": "2.0",
+    "result": {
+    "type":"jt_createToken",
+    "data":{
+        "Hash": "C0CA0215D1530B2A138FB069DB4B9593F2A6D8F98087EA12959A51DF05ADD03D",
+        "Id":"857DDB5EBFEBE2A92DB38D95E6F7649AD846D61F249AB7AE81D9EDD890C07041",
+        "Index":2,
+        "Info": "1414C09094153EAE9C1D3FB255EEDC7090167DD461F413BCA1DD5C9706283A5A",
+        "Items": [
+            {
+                "Name": "code",
+                "Value": "001"
+            },
+            {
+                "Name": "quality",
+                "Value": "99.99999%"
+            },
+            {
+                "Name": "weight",
+                "Value": "10"
+            }
+        ],
+        "Parent":"857DDB5EBFEBE2A92DB38D95E6F7649AD846D61F249AB7AE81D9EDD890C07041",
+        "TokenURI": "http://www.jingtum.com"
+    }
+    },
+    "status": "success"
+}
+```
+
+***
+
+#### <a name="jt_getTransactionWithDataByBlockNumberAndIndex"></a> jt_getTransactionWithDataByBlockNumberAndIndex 根据区块号和索引查询data的具体信息
+
+查询data(包括token）的具体信息
+
+##### Parameters 参数
+
+1. `DATA`, 32 Bytes - 区块哈希.
+2. `QUANTITY` - 交易索引.
+
+```js
+params: [
+   "12",
+   "0"
+]
+```
+
+##### Returns 返回值
+
+`type` - 类型，有jt_createInfo, jt_createToken与jt_transferToken
+`data` - data的详细信息
+
+##### Example 例子
+```js
+// Request 请求
+curl -X POST --data '{
+	"jsonrpc":"2.0",
+	"method":"jt_getTransactionWithDataByBlockNumberAndIndex",
+	"params":["12", "0"],
 	"id":1
 }' http://localhost:7545/v1/jsonrpc
 
