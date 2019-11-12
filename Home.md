@@ -1,1 +1,1 @@
-Welcome to the ipfslib wiki!
+[ipfslib的JSON_RPC手册](./ipfslib的JSON_RPC手册)
