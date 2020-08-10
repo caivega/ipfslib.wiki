@@ -51,8 +51,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_version","params":[],"id":1}'
 {
   "id":1,
   "jsonrpc":"2.0",
-  "result":"v0.2.1-dev",
-  "status":"success"
+  "result":"v0.2.1-dev"
 }
 ```
 ***
@@ -87,8 +86,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_createWallet","params":[],"id
       address": "jEKQpmjkgEmpHtr3J9GoTtYYaWdNcV1VRn",
       "secret": "shL9cid25m1mbqssNa31n7S1dTk1P"
     }
-  ],
-  "status":"success"
+  ]
 }
 ```
 
@@ -110,9 +108,8 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getAccount","params":["j9VSrH
     "Account": "j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E",
     "Sequence": 28,
     "Balance": "97999599999728"
+    }
   }
-},
-  "status":"success"
 }
 
 // 或者，代币的帐户信息
@@ -131,9 +128,8 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getAccount","params":["j9VSrH
 		"issuer": "jjjjjjjjjjjjjjjjjjjjjhoLvTp",
 		"value": "1e16"
 	 }
-  }
-},
-  "status":"success"
+    }
+  },
 }
 ```
 
@@ -164,8 +160,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_accounts","params":[],"id":1}
     "jPtkTgG9o4Jfq6w5G6FaNGgEnVRsSNoUuB:test",
     "jfRiTK5t9uBcmfYp5B95q5k3oggdwGLcSv",
     "j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E"
-  ],
-  "status": "success"
+  ]
 }
 ```
 ***
@@ -213,8 +208,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getCurrency","params":["Test"
 			"currency": "Test",
 			"issuer": "jjjjjjjjjjjjjjjjjjjjjhoLvTp"
 		}
-	},
-	"status": "success"
+	}
 }
 ```
 
@@ -240,8 +234,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_blockNumber","params":[],"id"
 {
   "id":1,
   "jsonrpc": "2.0",
-  "result": 112948,
-  "status": "success"
+  "result": 112948
 }
 ```
 
@@ -296,8 +289,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getBalance","params":["j9VSrH
   "ledger_hash":"6ACD74B8C7E0E9E9DE001BD98DCCA45F26CC47BE455C681CB32440BD1BF1991D",
   "ledger_index":10449036,
   "validated":true
-  },
-  "status":"success"
+  }
 }
 ```
 ***
@@ -371,8 +363,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getBlockByHash","params":["4F
     "ledger_hash": "4F8040D0EF9A2360DFE5E715D3991B75340DA937F5ABA00C7686B76B1F84E26E",
     "ledger_index": 113199,
     "validated": true
-  },
-  "status": "success"
+  }
 }
 ```
 
@@ -389,7 +380,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getBlockByHash","params":["4F
 
 ```js
 params: [
-	"113199",
+   "113199",
    true
 ]
 ```
@@ -439,8 +430,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionCount","params"
 {
 	"id":1,
 	"jsonrpc":"2.0","
-	result":1,
-	"status":"success"
+	result":1
 }
 ```
 
@@ -475,8 +465,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getBlockTransactionCountByHas
 {
 	"id":1,
 	"jsonrpc":"2.0",
-	"result":2,
-	"status":"success"
+	"result":2
 }
 ```
 
@@ -510,8 +499,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getBlockTransactionCountByNum
 {
   "id":1,
   "jsonrpc": "2.0",
-  "result":0,
-  "status":"success"
+  "result":0
 }
 ```
 
@@ -562,8 +550,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionByHash","params
     "ledger_hash": "3B98F9DB9BA4A91A140C5ACC8E6FAA01746408938E89F7D1963AEB257228DBBA",
     "ledger_index": 68120,
     "validated": true
-  },
-  "status": "success"
+  }
 }
 ```
 
@@ -724,8 +711,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionReceipt","param
     "TransactionIndex": 249,
     "TransactionResult": "tesSUCCESS",
     "hash": "0019A03D4D5CAC27A2B25F3E2BEBBE2B0FE68C758128481E7D50FFD2D12C6F55"
-  },
-  "status": "success"
+  }
 }
 ```
 ***
@@ -754,8 +740,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sign","params":["j9VSrHSiZPiJ
 {
   "id": 1,
   "jsonrpc": "2.0",
-  "result": "0x30450221008D119BA6ABB97D5A541D0BD5649AA0DC35E00C19E5C381A15611CD38E933B18902201E76D713F7966A1F1BAC6EFB87D0953F8697EB6DFE485F434F34D959ACD74FED",
-  "status": "success"
+  "result": "0x30450221008D119BA6ABB97D5A541D0BD5649AA0DC35E00C19E5C381A15611CD38E933B18902201E76D713F7966A1F1BAC6EFB87D0953F8697EB6DFE485F434F34D959ACD74FED"
 }
 ```
 
@@ -841,8 +826,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sendTransaction","params":[{"
   "jsonrpc": "2.0",
   "result": [
     "637FE35E7ECEDA862A1C51596945F69444C169796197CC174F449C176116395D"
-  ],
-  "status": "success"
+  ]
 }
 ```
 
@@ -926,8 +910,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_signTransaction","params":[{"
   "jsonrpc": "2.0",
   "result": [
     "120000228000000024000003FB61400000000000000168400000000000000C73210330E7FC9D56BB25D6893BA3F317AE5BCF33B3291BD63DB32654A313222F7FD0207446304402207268AD2FC68CD6AB8157F5BD0B0884F37DFF18D01E5414D6A277E33D4328D2BD02205502FDFFF00B7F1F9D7EB75329F65B50E619B6E1F9D24BE0D65F862419398A178114B5F762798A53D543A014CAF8B297CFF8F2F937E883145D2221763934C9380F43168B760199AC8C4DC074"
-  ],
-  "status": "success"
+  ]
 }
 ```
 
@@ -962,8 +945,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sendRawTransaction","params":
   "jsonrpc": "2.0",
   "result": [
     "15392C8703C7141F3604C6DF251E5FB361FA3DF7B835843EF007EA51508FF77D"
-  ],
-  "status": "success"
+  ]
 }
 ```
 
@@ -989,9 +971,9 @@ wscat --connect ws://localhost:7545/v1/subscribe
 > {"id":0,"method":"jt_subscribe","params":["block"]}
 
 // Result 结果
-< {"id":0,"jsonrpc":"2.0","result":{"ledger":{"accepted":true,"account_hash":"397EC2727C864636DC51D4C594983605B2334FB0F9DE30851FE94467D4410EC4","close_time":610775050,"close_time_human":"2019-May-10 03:44:10","close_time_resolution":10,"closed":true,"hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","ledger_hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","ledger_index":"12761526","parent_hash":"31200D4524067AECB8AEEF1D8F5793890FDAAACB2B6DBE3B983D37CE42B7B461","seqNum":"12761526","totalCoins":"599999999999460713","total_coins":"599999999999460713","transaction_hash":"A54BC89F0670726B7D5665F3F6A5D010EBA01FB68D04BDEE22CAB029A97BDBDB","transactions":["080EF134D42A8FE2449D52E3E1766EDDD696E4EB4678E5D69126371B1497FABB","1EF11FFAA65534EC4EA7640890ECEEBE35CD0F19AF061BC54A63821753F2B47C","2D2983AFB410E1CBB819CAC3C96928FD925005394D3B33863F49FBDDA471F8A6","33C6D09A6D24E8A2591EF9D074EBD8B86F3935406579D8C1ADF6D098DAED2D9A","667C7FA2D3A8DAE22054CF28C1A72C5CAAFC952F0DF4A71E72F7EF5C8F639BC9","EF396C45D7C71832D4EC9EB9317BB7578210D24BC38FAB8EC5C8442C315C3454"]},"ledger_hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","ledger_index":12761526,"validated":true},"status":"success"}
+< {"id":0,"jsonrpc":"2.0","result":{"ledger":{"accepted":true,"account_hash":"397EC2727C864636DC51D4C594983605B2334FB0F9DE30851FE94467D4410EC4","close_time":610775050,"close_time_human":"2019-May-10 03:44:10","close_time_resolution":10,"closed":true,"hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","ledger_hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","ledger_index":"12761526","parent_hash":"31200D4524067AECB8AEEF1D8F5793890FDAAACB2B6DBE3B983D37CE42B7B461","seqNum":"12761526","totalCoins":"599999999999460713","total_coins":"599999999999460713","transaction_hash":"A54BC89F0670726B7D5665F3F6A5D010EBA01FB68D04BDEE22CAB029A97BDBDB","transactions":["080EF134D42A8FE2449D52E3E1766EDDD696E4EB4678E5D69126371B1497FABB","1EF11FFAA65534EC4EA7640890ECEEBE35CD0F19AF061BC54A63821753F2B47C","2D2983AFB410E1CBB819CAC3C96928FD925005394D3B33863F49FBDDA471F8A6","33C6D09A6D24E8A2591EF9D074EBD8B86F3935406579D8C1ADF6D098DAED2D9A","667C7FA2D3A8DAE22054CF28C1A72C5CAAFC952F0DF4A71E72F7EF5C8F639BC9","EF396C45D7C71832D4EC9EB9317BB7578210D24BC38FAB8EC5C8442C315C3454"]},"ledger_hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","ledger_index":12761526,"validated":true}}
 
-< {"id":0,"jsonrpc":"2.0","result":{"ledger":{"accepted":true,"account_hash":"C88FD29227E084FC2D3513300CF8666EA81FEB81464F82C3FD9F4C103C1E832A","close_time":610775060,"close_time_human":"2019-May-10 03:44:20","close_time_resolution":10,"closed":true,"hash":"629BB7D4CDA5A5C2F385B2A66698410B1B1F4D1C41A1B8710CF3ADB64A87650E","ledger_hash":"629BB7D4CDA5A5C2F385B2A66698410B1B1F4D1C41A1B8710CF3ADB64A87650E","ledger_index":"12761527","parent_hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","seqNum":"12761527","totalCoins":"599999999999460713","total_coins":"599999999999460713","transaction_hash":"7884EF3E9A96E098CC651A6EA95096FACA9FF38B9825D5C787CC51EDFEF077B0","transactions":["515B9DF8927DC3D7FC1D97FDAC07A928E8C50D4B977A3C570640F51415ADE29F","C38AEC230B27577F5F001CEBB037347E1C1460681E59E491FD0C3B50C9DC6658","DFB620FE9A4BDAB63D47AA9F48383709CB2F582E94A002B6C69EA6E4E8B48A75"]},"ledger_hash":"629BB7D4CDA5A5C2F385B2A66698410B1B1F4D1C41A1B8710CF3ADB64A87650E","ledger_index":12761527,"validated":true},"status":"success"}
+< {"id":0,"jsonrpc":"2.0","result":{"ledger":{"accepted":true,"account_hash":"C88FD29227E084FC2D3513300CF8666EA81FEB81464F82C3FD9F4C103C1E832A","close_time":610775060,"close_time_human":"2019-May-10 03:44:20","close_time_resolution":10,"closed":true,"hash":"629BB7D4CDA5A5C2F385B2A66698410B1B1F4D1C41A1B8710CF3ADB64A87650E","ledger_hash":"629BB7D4CDA5A5C2F385B2A66698410B1B1F4D1C41A1B8710CF3ADB64A87650E","ledger_index":"12761527","parent_hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","seqNum":"12761527","totalCoins":"599999999999460713","total_coins":"599999999999460713","transaction_hash":"7884EF3E9A96E098CC651A6EA95096FACA9FF38B9825D5C787CC51EDFEF077B0","transactions":["515B9DF8927DC3D7FC1D97FDAC07A928E8C50D4B977A3C570640F51415ADE29F","C38AEC230B27577F5F001CEBB037347E1C1460681E59E491FD0C3B50C9DC6658","DFB620FE9A4BDAB63D47AA9F48383709CB2F582E94A002B6C69EA6E4E8B48A75"]},"ledger_hash":"629BB7D4CDA5A5C2F385B2A66698410B1B1F4D1C41A1B8710CF3ADB64A87650E","ledger_index":12761527,"validated":true}}
 
 ```
 
@@ -1018,7 +1000,7 @@ wscat --connect ws://localhost:7545/v1/subscribe
 > {"id":1,"method":"jt_unsubscribe","params":["block", 0]}
 
 // Result 结果
-< {"id":1,"jsonrpc":"2.0","result":"done","status":"success"}
+< {"id":1,"jsonrpc":"2.0","result":"done"}
 
 ```
 
@@ -1046,8 +1028,7 @@ curl -X POST --data '{"params":["jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh","validated"
         "ledger_hash": "443AADF864838F4F1C62C93F9BCA5721F987851CE1D4DB19F9CF28CB226AFE33",
         "ledger_index": 113996,
         "validated": true
-    },
-    "status": "success"
+    }
 }
 ```
 
