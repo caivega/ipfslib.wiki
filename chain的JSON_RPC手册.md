@@ -810,14 +810,16 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionReceipt","param
 ##### Parameters 参数
 账户，信息
 
-1. `OBJECT` - 交易对象
-  - `from(address)`: `ADDRESS` - 交易发起一方的地址
-  - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患
-  - `message`: `STRING` - 十六进制表示的字符串   
+1. `ARRAY`
+    * `OBJECT` - 交易对象
+      - `from(address)`: `ADDRESS` - 交易发起一方的地址
+      - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患
+      - `message`: `STRING` - 十六进制表示的字符串   
 
 ##### Returns 返回值
 
-`DATA`: 签名
+`ARRAY`
+  * `DATA`: 签名
 
 ##### Example 例子
 
@@ -841,16 +843,17 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sign","params":["j9VSrHSiZPiJ
 
 ##### Parameters 参数
 
-1. `OBJECT` - 交易对象
-  - `from`: `ADDRESS` - 交易发起一方的地址
-  - `to`: `ADDRESS` - (当创建新交易时可选) 交易所指向的地址
-  - `fee`: `STRING`  - (可选，默认12) 执行交易所需提供的交易费用
-  - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患
-  - `value`: `STRING`  - 整数交易金额, 有如下三种格式   
-  1). "100" 等同第二种格式   
-  2). "100/SWT"   
-  3). "100/CNY/jGr9kAJ1grFwK4FtQmYMm5MRnLzm93CV9C"   
-  - `memo`: `ARRAY`   
+1. `ARRAY`
+    * `OBJECT` - 交易对象
+        - `from`: `ADDRESS` - 交易发起一方的地址
+        - `to`: `ADDRESS` - (当创建新交易时可选) 交易所指向的地址
+        - `fee`: `STRING`  - (可选，默认12) 执行交易所需提供的交易费用
+        - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患
+        - `value`: `STRING`  - 整数交易金额, 有如下三种格式   
+          1). "100" 等同第二种格式   
+          2). "100/SWT"   
+          3). "100/CNY/jGr9kAJ1grFwK4FtQmYMm5MRnLzm93CV9C"   
+          - `memo`: `ARRAY`   
   
   ```js
   [
@@ -900,7 +903,8 @@ params: [
 
 ##### Returns 返回值
 
-`DATA`, 32 Bytes - 返回交易哈希，当交易不存在时返回0哈希.
+`ARRAY`
+  * `DATA`, 32 Bytes - 返回交易哈希，当交易不存在时返回0哈希.
 
 使用 [jt_getTransactionReceipt](#jt_getTransactionReceipt) 来获取交易收据
 
@@ -927,16 +931,17 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sendTransaction","params":[{"
 
 ##### Parameters 参数
 
-1. `OBJECT` - 交易对象
-  - `from`: `ADDRESS` - 交易发起一方的地址
-  - `to`: `ADDRESS` - (当创建新交易时可选) 交易所指向的地址。
-  - `fee`: `STRING`  - (可选，默认12) 执行交易所需提供的交易费用.
-  - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患 
-  - `value`: `STRING`  - 整数交易金额, 有如下三种格式   
-  1). "100" 等同第二种格式   
-  2). "100/SWT"   
-  3). "100/CNY/jGr9kAJ1grFwK4FtQmYMm5MRnLzm93CV9C"   
-  - `memo`: `ARRAY`   
+1. `ARRAY`
+    * `OBJECT` - 交易对象
+      - `from`: `ADDRESS` - 交易发起一方的地址
+      - `to`: `ADDRESS` - (当创建新交易时可选) 交易所指向的地址。
+      - `fee`: `STRING`  - (可选，默认12) 执行交易所需提供的交易费用.
+      - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患 
+      - `value`: `STRING`  - 整数交易金额, 有如下三种格式   
+         1). "100" 等同第二种格式   
+         2). "100/SWT"   
+         3). "100/CNY/jGr9kAJ1grFwK4FtQmYMm5MRnLzm93CV9C"   
+      - `memo`: `ARRAY`   
   
   ```js
   [
@@ -963,7 +968,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sendTransaction","params":[{"
 		]
 	```
 
-```js
+        ```js
 params: [
 	{
 		"from":"jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh",
@@ -986,7 +991,8 @@ params: [
 
 ##### Returns 返回值
 
-`DATA` - 十六进制的签名交易.
+`ARRAY`
+  * `DATA` - 十六进制的签名交易.
 
 ##### Example 例子
 ```js
@@ -1011,7 +1017,8 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_signTransaction","params":[{"
 
 ##### Parameters 参数
 
-1. `DATA`, 签署后的交易数据.
+1. `ARRAY`
+     * `DATA`, 签署后的交易数据.
 
 ```js
 params: ["120000228000000024000003FB61400000000000000168400000000000000C73210330E7FC9D56BB25D6893BA3F317AE5BCF33B3291BD63DB32654A313222F7FD0207446304402207268AD2FC68CD6AB8157F5BD0B0884F37DFF18D01E5414D6A277E33D4328D2BD02205502FDFFF00B7F1F9D7EB75329F65B50E619B6E1F9D24BE0D65F862419398A178114B5F762798A53D543A014CAF8B297CFF8F2F937E883145D2221763934C9380F43168B760199AC8C4DC074"]
@@ -1093,8 +1100,6 @@ wscat --connect ws://localhost:7545/v1/subscribe
 
 ```
 
-
-
 ## <a name="json-rpc-api-reference"></a>JSON REST API Reference JSON格式的API引用
 
 POST or GET, /v1/jsonrpc/[JSON-RPC methods](#json-rpc-methods)?params=xxxx
@@ -1136,4 +1141,3 @@ curl -X POST --data '{"params":["jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh","validated"
 - `Block Hash String` - 区块哈希，字符串
 - `String "current"` - 表示当前区块
 - `String "validated"` - 最新生效的区块
-- `String "closed"` - 最近关闭的区块
