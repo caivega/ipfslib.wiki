@@ -810,8 +810,10 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionReceipt","param
 ##### Parameters 参数
 账户，信息
 
-1. `DATA` - 地址
-2. `DATA`, N Bytes - 要签名的消息
+1. `OBJECT` - 交易对象
+  - `from(address)`: `ADDRESS` - 交易发起一方的地址
+  - `secret`: `STRING` - (可选) 注意：此时secret将在网络上明文传输，存在安全隐患
+  - `message`: `STRING` - 十六进制表示的字符串   
 
 ##### Returns 返回值
 
