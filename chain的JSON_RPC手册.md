@@ -171,8 +171,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_createAccount","params":["tes
       "nickname": "test",
       "type": "ECDSA"
     }
-  ],
-  "status":"success"
+  ]
 }
 ```
 
