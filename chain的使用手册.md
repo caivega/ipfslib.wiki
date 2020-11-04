@@ -14,10 +14,10 @@ URL：http://{rpcaddr}:{rpcport}/v1/jsonrpc
   * -wsaddr 设置websocket服务的地址，默认为"localhost"
   * -wsport 设置websocket服务的端口，默认为7546
 
-测试网页: http://{wsaddr}:{wsport}/test
+测试网页: http://{wsaddr}:{wsport}/test   
 URL: ws://{wsaddr}:{wsport}/v1/jsonrpc
 
-测试网页: http://{wsaddr}:{wsport}/subscribe
+测试网页: http://{wsaddr}:{wsport}/subscribe   
 URL: ws://{wsaddr}:{wsport}/v1/subscribe
 
 注：两者功能一致，推荐发送命令使用/v1/jsonrpc, 订阅区块等信息使用/v1/subscribe
