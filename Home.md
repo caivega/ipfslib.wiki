@@ -1,1 +1,1 @@
-[ipfslib的JSON_RPC手册](./ipfslib的JSON_RPC手册)
+见右边wiki列表
