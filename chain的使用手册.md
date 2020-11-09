@@ -21,3 +21,20 @@ URL: ws://{wsaddr}:{wsport}/v1/jsonrpc
 URL: ws://{wsaddr}:{wsport}/v1/subscribe
 
 注：两者功能一致，推荐发送命令使用/v1/jsonrpc, 订阅区块等信息使用/v1/subscribe
+
+
+### 指定底层币
+
+命令行参数：
+  * -code 指定底层币名称。默认为SWT。
+
+### log级别
+
+命令行参数：
+  * log_level 指定输出的log级别。
+
+### 启动命令实例
+```
+./skywell.chain -code="SWT" -rpc -rpcaddr="0.0.0.0" -rpcport=9545 -ws -wsaddr="0.0.0.0" -wsport=9546 -manage -manageaddr="0.0.0.0" -log_level=2 -log_to_ws -log_wsaddr="0.0.0.0" -log_wsport=5142 -log_ws_crossdomain="*"
+```
+
