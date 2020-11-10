@@ -184,9 +184,9 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_createAccount","params":["tes
 ##### Parameters 参数
 
 1. `DATA` - 所要查询余额的地址或昵称
-2. `SYMBOL` - 所要查询代币的符号，比如‘SWT’，‘TEST’等.
-3. `ISSUER` - 所要查询代币的发行地址.
-4. `QUANTITY|TAG` - 区块编号, 区块哈希, 或者是字符串 `"validated"`, `"current"`, `"closed"`中的一个, 详见 [default block parameter](#the-default-block-parameter)
+2. `STRING` - 可省略，所要查询的代币符号
+3. `STRING` - 可省略，所要查询的代币的发行地址
+4. `QUANTITY|TAG` - 可省略，区块编号, 区块哈希, 或者是字符串 `"validated"`, `"current"`, `"closed"`中的一个, 详见 [default block parameter](#the-default-block-parameter)
 
 ```js
 params: [
@@ -268,8 +268,10 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_accounts","params":[],"id":1}
 
 ```js
 params: [
-   "Test"
-]
+        "TSC_122",
+        "jjjjjjjjjjjjjjjjjjjjjhoLvTp",
+        "validated"
+    ]
 ```
 
 ##### Returns 返回值
@@ -337,10 +339,10 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_blockNumber","params":[],"id"
 
 ##### Parameters 参数
 
-1. `DATA` - 所要查询余额的地址.
-2. `SYMBOL` - 所要查询代币的符号，比如‘SWT’，‘TEST’等.
-3. `ISSUER` - 所要查询代币的发行地址.
-4. `QUANTITY|TAG` - 区块编号, 区块哈希, 或者是字符串 `"validated"`, `"current"`, `"closed"`中的一个, 详见 [default block parameter](#the-default-block-parameter)
+1. `DATA` - 所要查询余额的地址或昵称
+2. `STRING` - 可省略，所要查询的代币符号
+3. `STRING` - 可省略，所要查询的代币的发行地址
+4. `QUANTITY|TAG` - 可省略，区块编号, 区块哈希, 或者是字符串 `"validated"`, `"current"`, `"closed"`中的一个, 详见 [default block parameter](#the-default-block-parameter)
 
 ```js
 params: [
