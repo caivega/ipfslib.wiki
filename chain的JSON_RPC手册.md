@@ -137,7 +137,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getAccount","params":["j9VSrH
 
 #### <a name="jt_createAccount"></a>jt_createAccount 在服务器端创建一个帐户
 
-返回给定地址的帐户地址，昵称及帐户类型
+返回给定地址的帐户地址，昵称及帐户类型。用jt_createAccount创建的帐户，在创建的节点上保存了完整的账户信息，在该节点转账可以不需要secret。如果不需要在节点保存账户信息，可以使用jt_createWallet创建账户。
 
 ##### Parameters 参数
 
@@ -154,7 +154,6 @@ params: [
 ##### Returns 返回值
 
 `OBJECT` - 创建的帐户的地址，昵称及类型
-
 
 ##### Example 例子
 ```js
