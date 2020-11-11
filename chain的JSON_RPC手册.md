@@ -13,6 +13,7 @@
 		* [jt_getTransactionCount](#jt_getTransactionCount)
 		* [jt_getBlockTransactionCountByHash](#jt_getBlockTransactionCountByhash)
 		* [jt_getBlockTransactionCountByNumber](#jt_getBlockTransactionCountByNumber)
+		* [jt_getTransactionByIndex](#jt_getTransactionByIndex)
 		* [jt_getTransactionByHash](#jt_getTransactionByHash)
 		* [jt_getTransactionByBlockHashAndIndex](#jt_getTransactionByBlockHashAndIndex)
 		* [jt_getTransactionByBlockNumberAndIndex](#jt_getTransactionByBlockNumberAndIndex)
@@ -599,6 +600,58 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getBlockTransactionCountByNum
 }
 ```
 
+
+***
+
+#### <a name="jt_getTransactionByIndex"></a>jt_getTransactionByIndex 根据区块索引获取交易信息
+
+返回交易哈希请求的交易信息
+
+
+##### Parameters 参数
+
+1. 
+2. `QUANTITY` - 交易索引.
+
+```js
+params: [
+        "j43x4vLAy6hW6AE3r9QqFqudmH2ajBzYm9",
+        2536
+    ]
+```
+
+##### Returns 返回值
+
+`Object` - 返回一个交易对象，当交易不存在时返回`null`
+
+##### Example 例子
+```js
+// Request 请求
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionByIndex","params": ["j43x4vLAy6hW6AE3r9QqFqudmH2ajBzYm9", 2536],"id":1}' http://localhost:7545/v1/jsonrpc
+
+// Result 结果
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "Account": "jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh",
+    "Amount": "1",
+    "Destination": "j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E",
+    "Fee": "12",
+    "Flags": 2147483648,
+    "Sequence": 362,
+    "SigningPubKey": "0330E7FC9D56BB25D6893BA3F317AE5BCF33B3291BD63DB32654A313222F7FD020",
+    "TransactionType": "Payment",
+    "TxnSignature": "3045022100EAAE8B2E451D784CEE5406BBFE4FDA286152AC3395F672AF09689D2F85C4510D02202EF038B5DF3088A2AC097EF1617103BDDF2513FFA11D8E5E868C6465BDDADBCC",
+    "date": 587199710,
+    "hash": "0019A03D4D5CAC27A2B25F3E2BEBBE2B0FE68C758128481E7D50FFD2D12C6F55",
+    "inLedger": 68120,
+    "ledger_hash": "3B98F9DB9BA4A91A140C5ACC8E6FAA01746408938E89F7D1963AEB257228DBBA",
+    "ledger_index": 68120,
+    "validated": true
+  }
+}
+```
 
 ***
 
