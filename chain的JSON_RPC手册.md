@@ -603,20 +603,20 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getBlockTransactionCountByNum
 
 ***
 
-#### <a name="jt_getTransactionByIndex"></a>jt_getTransactionByIndex 根据区块索引获取交易信息
+#### <a name="jt_getTransactionByIndex"></a>jt_getTransactionByIndex 根据交易索引获取交易信息
 
 返回交易哈希请求的交易信息
 
 
 ##### Parameters 参数
 
-1. 
+1. `DATA` - 所要查询交易的地址或昵称
 2. `QUANTITY` - 交易索引.
 
 ```js
 params: [
         "j43x4vLAy6hW6AE3r9QqFqudmH2ajBzYm9",
-        2536
+        1
     ]
 ```
 
@@ -627,29 +627,87 @@ params: [
 ##### Example 例子
 ```js
 // Request 请求
-curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionByIndex","params": ["j43x4vLAy6hW6AE3r9QqFqudmH2ajBzYm9", 2536],"id":1}' http://localhost:7545/v1/jsonrpc
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionByIndex","params": ["j43x4vLAy6hW6AE3r9QqFqudmH2ajBzYm9", 1],"id":1}' http://localhost:7545/v1/jsonrpc
 
 // Result 结果
 {
-  "id": 1,
-  "jsonrpc": "2.0",
-  "result": {
-    "Account": "jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh",
-    "Amount": "1",
-    "Destination": "j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E",
-    "Fee": "12",
-    "Flags": 2147483648,
-    "Sequence": 362,
-    "SigningPubKey": "0330E7FC9D56BB25D6893BA3F317AE5BCF33B3291BD63DB32654A313222F7FD020",
-    "TransactionType": "Payment",
-    "TxnSignature": "3045022100EAAE8B2E451D784CEE5406BBFE4FDA286152AC3395F672AF09689D2F85C4510D02202EF038B5DF3088A2AC097EF1617103BDDF2513FFA11D8E5E868C6465BDDADBCC",
-    "date": 587199710,
-    "hash": "0019A03D4D5CAC27A2B25F3E2BEBBE2B0FE68C758128481E7D50FFD2D12C6F55",
-    "inLedger": 68120,
-    "ledger_hash": "3B98F9DB9BA4A91A140C5ACC8E6FAA01746408938E89F7D1963AEB257228DBBA",
-    "ledger_index": 68120,
-    "validated": true
-  }
+    "id": 1,
+    "jsonrpc": "2.0",
+    "result": {
+        "TransactionType": "Payment",
+        "Flags": 2147483648,
+        "Account": "j43x4vLAy6hW6AE3r9QqFqudmH2ajBzYm9",
+        "Sequence": 1,
+        "Fee": "10",
+        "SigningPubKey": "02064D6800EA3FB2DE01804F4D7257088EEEC355C516548EC8C029EA9C6FC98B92",
+        "TxnSignature": "30450221008D4B714A9E3BB143A7CB0E3D0EFC9D5ECBFF96BD4D541AC7270D87767BCF834C02200978799D68C8445837EEB586895C058589F3B50921FEF751E5074AB00643F2CB",
+        "Memos": [
+            {
+                "Memo": {
+                    "MemoType": "",
+                    "MemoData": "4141414141414141",
+                    "MemoFormat": ""
+                }
+            }
+        ],
+        "hash": "63B2FD8F40420DE5BE92E60A04961047CBAB27668F518FC4ADBA95406AE432CC",
+        "Destination": "jLTnL6yUXwuhR1uL3FLTMwG1r4PxZaUECM",
+        "Amount": "1",
+        "date": 657620535,
+        "inLedger": 1116,
+        "ledger_index": 1116,
+        "meta": {
+            "AffectedNodes": [
+                {
+                    "ModifiedNode": {
+                        "FinalFields": {
+                            "Hash": "0000000000000000000000000000000000000000000000000000000000000000",
+                            "Account": "jhCVwTcg5aYWMMdfDmwqYxBr5NMA1PDfyg",
+                            "Sequence": 0,
+                            "Balance": "20370"
+                        },
+                        "LedgerEntryType": "AccountRoot",
+                        "PreviousFields": {
+                            "Hash": "0000000000000000000000000000000000000000000000000000000000000000",
+                            "Account": "jhCVwTcg5aYWMMdfDmwqYxBr5NMA1PDfyg",
+                            "Sequence": 0,
+                            "Balance": "20360"
+                        }
+                    }
+                },
+                {
+                    "ModifiedNode": {
+                        "FinalFields": {
+                            "Hash": "0000000000000000000000000000000000000000000000000000000000000000",
+                            "Account": "j43x4vLAy6hW6AE3r9QqFqudmH2ajBzYm9",
+                            "Sequence": 1,
+                            "Balance": "100001000011"
+                        },
+                        "LedgerEntryType": "AccountRoot",
+                        "PreviousFields": {
+                            "Hash": "0000000000000000000000000000000000000000000000000000000000000000",
+                            "Account": "j43x4vLAy6hW6AE3r9QqFqudmH2ajBzYm9",
+                            "Sequence": 0,
+                            "Balance": "100001000022"
+                        }
+                    }
+                },
+                {
+                    "CreatedNode": {
+                        "LedgerEntryType": "AccountRoot",
+                        "NewFields": {
+                            "Hash": "0000000000000000000000000000000000000000000000000000000000000000",
+                            "Account": "jLTnL6yUXwuhR1uL3FLTMwG1r4PxZaUECM",
+                            "Sequence": 0,
+                            "Balance": "1"
+                        }
+                    }
+                }
+            ],
+            "TransactionIndex": 0,
+            "TransactionResult": "tesSUCCESS"
+        }
+    }
 }
 ```
 
