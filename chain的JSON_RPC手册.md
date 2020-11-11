@@ -973,8 +973,8 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sign","params":["j9VSrHSiZPiJ
           1). "100" 等同第二种格式   
           2). "100/SWT"   
           3). "100/CNY/jGr9kAJ1grFwK4FtQmYMm5MRnLzm93CV9C"   
-          - `memo`: `ARRAY`   
-  
+        - `memo`: `ARRAY`   
+        - `sequence`: `QUANTITY` - 可省略，发送交易的序列号
   ```js
   [
 			{
@@ -1004,8 +1004,11 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sign","params":["j9VSrHSiZPiJ
 params: [
 	{
 		"from":"jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh",
+		"secret": "...",
 		"to":"j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E",
 		"value":"1"
+		"fee": "10",
+		"sequence": 370,
 	}
 ]
 ```
@@ -1062,6 +1065,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sendTransaction","params":[{"
          2). "100/SWT"   
          3). "100/CNY/jGr9kAJ1grFwK4FtQmYMm5MRnLzm93CV9C"   
       - `memo`: `ARRAY`   
+      - `sequence`: `QUANTITY` - 可省略，发送交易的序列号
   
   ```js
   [
@@ -1092,8 +1096,11 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sendTransaction","params":[{"
 params: [
 	{
 		"from":"jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh",
+		"secret": "...",
 		"to":"j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E",
 		"value":"1"
+		"fee": "10",
+		"sequence": 370,
 	}
 ]
 ```
@@ -1246,7 +1253,8 @@ curl -X POST --data '{"params":["jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh","validated"
 }
 ```
 
-## 默认区块参数
+
+## <a name="#default-block-parameter"></a> 默认区块参数
 
 以下方法有额外的默认区块参数
 
