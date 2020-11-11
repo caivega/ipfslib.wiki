@@ -25,7 +25,7 @@
 		* [jt_subscribe](#jt_subscribe)
 		* [jt_unsubscribe](#jt_unsubscribe)
   	- [JSON RPC API Reference](#json-rpc-api-reference) 
-  	- [默认区块参数](#default-block-parameter)
+  	- [默认区块参数](#the-default-block-parameter)
 
 ## <a name="json-rpc-api"><a name="json-rpc-methods"></a>JSON RPC API Reference
 
@@ -1254,7 +1254,7 @@ curl -X POST --data '{"params":["jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh","validated"
 ```
 
 
-## <a name="#default-block-parameter"></a> 默认区块参数
+## <a name="#the-default-block-parameter"></a> 默认区块参数
 
 以下方法有额外的默认区块参数
 
