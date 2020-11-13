@@ -1258,7 +1258,7 @@ curl -X POST --data '{"params":["jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh","validated"
 ```
 
 
-## <a name="#the-default-block-parameter"></a> 默认区块参数
+## <a name="the-default-block-parameter"></a> 默认区块参数
 
 以下方法有额外的默认区块参数
 
