@@ -186,7 +186,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_createAccount","params":["tes
 1. `DATA` - 所要查询余额的地址或昵称
 2. `STRING` - 可省略，所要查询的代币符号
 3. `STRING` - 可省略，所要查询的代币的发行地址
-4. `QUANTITY|TAG` - 可省略，区块编号, 区块哈希, 或者是字符串 `"validated"`, `"current"`中的一个, 详见 [default block parameter](#the-default-block-parameter)
+4. `QUANTITY|TAG` - 可省略，详见 [默认区块参数](#the-default-block-parameter)
 
 ```js
 params: [
@@ -264,7 +264,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_accounts","params":[],"id":1}
 
 1. `STRING` -  所要查询的代币符号
 2. `STRING` - 可省略，所要查询的代币的发行地址
-3. `QUANTITY|TAG` - 可省略，区块编号, 区块哈希, 或者是字符串 `"validated"`, `"current"`中的一个, 详见 [default block parameter](#the-default-block-parameter)
+3. `QUANTITY|TAG` - 可省略，详见 [默认区块参数](#the-default-block-parameter)
 
 ```js
 params: [
@@ -342,7 +342,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_blockNumber","params":[],"id"
 1. `DATA` - 所要查询余额的地址或昵称
 2. `STRING` - 可省略，所要查询的代币符号
 3. `STRING` - 可省略，所要查询的代币的发行地址
-4. `QUANTITY|TAG` - 可省略，区块编号, 区块哈希, 或者是字符串 `"validated"`, `"current"`中的一个, 详见 [default block parameter](#the-default-block-parameter)
+4. `QUANTITY|TAG` - 可省略，详见 [默认区块参数](#the-default-block-parameter)
 
 ```js
 params: [
@@ -472,7 +472,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getBlockByHash","params":["4F
 
 ##### Parameters 参数
 
-1. `QUANTITY|TAG` - 区块编号，或者是字符串`"earliest"`, `"latest"`, `"pending"`中的一个, 正如在 [default block parameter](#the-default-block-parameter)里的一样.
+1. `QUANTITY|TAG` - 区块编号，或者如在 [默认区块参数](#the-default-block-parameter)里的一样.
 2. `Boolean` - 如果参数为true`，则返回整个交易对象，如果参数为`false`则只返回交易哈希。
 
 ```js
@@ -504,7 +504,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getBlockByNumber","params":["
 ##### Parameters 参数
 
 1. `DATA` - 地址.
-2. `QUANTITY|TAG` - 区块编号, 区块哈希, 或者是字符串 `"validated"`, `"current"`中的一个, 详见 [default block parameter](#the-default-block-parameter)
+2. `QUANTITY|TAG` - 可省略, 详见 [默认区块参数](#the-default-block-parameter)
 
 ```js
 params: [
@@ -801,7 +801,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionByBlockHashAndI
 
 ##### Parameters 参数
 
-1. `QUANTITY|TAG` - 区块编号，或者是字符串`"earliest"`, `"latest"`, `"pending"`中的一个, 正如在 [default block parameter](#the-default-block-parameter)里的一样.
+1. `QUANTITY|TAG` - 区块编号，或者如在 [默认区块参数](#the-default-block-parameter)里的一样.
 2. `QUANTITY` - 交易索引.
 
 ```js
