@@ -1262,6 +1262,8 @@ curl -X POST --data '{"params":["jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh","validated"
 
 以下方法有额外的默认区块参数
 
+- [jt_getAccount](#jt_getAccount)
+- [jt_getCurrency](#jt_getCurrency)
 - [jt_getBalance](#jt_getBalance)
 - [jt_getTransactionCount](#jt_getTransactionCount)
 
@@ -1271,5 +1273,8 @@ curl -X POST --data '{"params":["jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh","validated"
 
 - `Block Number String` - 区块编号，整数
 - `Block Hash String` - 区块哈希，字符串
-- `String "current"` - 表示当前区块
+- `String "current"` - 表示当前正在生成的区块
 - `String "validated"` - 最新生效的区块
+- `String "earliest"` - 表示当前最早的区块，一般指创世区块（block 0)
+- `String "latest"` - 同"validated"
+- `String "pending"` - 同"current"
