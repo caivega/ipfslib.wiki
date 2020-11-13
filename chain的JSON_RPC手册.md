@@ -1180,7 +1180,8 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sendRawTransaction","params":
 
 ##### Parameters 参数
 
-1. `STRING` - 订阅内容，可为block, tx三者之一
+1. `STRING` - 订阅内容，可为block, tx, token及account四者之一
+2. `STRING` - 订阅参数，可选，当前为兼容以前，只有新的token及account有参数
 
 ##### Returns 返回值
 
@@ -1192,6 +1193,9 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sendRawTransaction","params":
 // Request 请求
 wscat --connect ws://localhost:7545/v1/subscribe
 > {"id":0,"method":"jt_subscribe","params":["block"]}
+或
+> {"id":0,"method":"jt_subscribe","params":["account", "jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh"]}
+> {"id":0,"method":"jt_subscribe","params":["token", "TEST"]}
 
 // Result 结果
 < {"id":0,"jsonrpc":"2.0","result":{"ledger":{"accepted":true,"account_hash":"397EC2727C864636DC51D4C594983605B2334FB0F9DE30851FE94467D4410EC4","close_time":610775050,"close_time_human":"2019-May-10 03:44:10","close_time_resolution":10,"closed":true,"hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","ledger_hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","ledger_index":"12761526","parent_hash":"31200D4524067AECB8AEEF1D8F5793890FDAAACB2B6DBE3B983D37CE42B7B461","seqNum":"12761526","totalCoins":"599999999999460713","total_coins":"599999999999460713","transaction_hash":"A54BC89F0670726B7D5665F3F6A5D010EBA01FB68D04BDEE22CAB029A97BDBDB","transactions":["080EF134D42A8FE2449D52E3E1766EDDD696E4EB4678E5D69126371B1497FABB","1EF11FFAA65534EC4EA7640890ECEEBE35CD0F19AF061BC54A63821753F2B47C","2D2983AFB410E1CBB819CAC3C96928FD925005394D3B33863F49FBDDA471F8A6","33C6D09A6D24E8A2591EF9D074EBD8B86F3935406579D8C1ADF6D098DAED2D9A","667C7FA2D3A8DAE22054CF28C1A72C5CAAFC952F0DF4A71E72F7EF5C8F639BC9","EF396C45D7C71832D4EC9EB9317BB7578210D24BC38FAB8EC5C8442C315C3454"]},"ledger_hash":"89E9FBB0C2D0930FA1B70138EDDDA094B850542FE553A6C649B6A57470757221","ledger_index":12761526,"validated":true}}
