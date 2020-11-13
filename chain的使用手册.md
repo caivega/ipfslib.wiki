@@ -22,6 +22,9 @@ URL: ws://{wsaddr}:{wsport}/v1/subscribe
 
 注：两者功能一致，推荐发送命令使用/v1/jsonrpc, 订阅区块等信息使用/v1/subscribe
 
+### 启动时是否从0开始一一验证区块
+
+  * -verify, 默认为false, 直接装载快照，启动时不一一验证区块，当设置为true时，会像以前一样，启动时会从0开始一一装载并验证区块
 
 ### 指定底层币
 
@@ -31,7 +34,7 @@ URL: ws://{wsaddr}:{wsport}/v1/subscribe
 ### log级别
 
 命令行参数：
-  * log_level 指定输出的log级别。
+  * -log_level 指定输出的log级别，0，1日志较少，2非常详细。
 
 ### 启动命令实例
 ```
