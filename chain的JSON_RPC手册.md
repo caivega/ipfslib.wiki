@@ -945,13 +945,13 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionReceipt","param
 
 ```js
 // Request 请求
-curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sign","params":["j9VSrHSiZPiJBPUS6iwYiT8yfy8iFbeR4E","0xdeadbeaf"],"id":1}' http://localhost:7545/v1/jsonrpc
+curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sign","params":[{"from":"root","message":"0xdeadbeaf"}],"id":1}' http://localhost:7545/v1/jsonrpc
 
 // Result 结果
 {
   "id": 1,
   "jsonrpc": "2.0",
-  "result": "0x30450221008D119BA6ABB97D5A541D0BD5649AA0DC35E00C19E5C381A15611CD38E933B18902201E76D713F7966A1F1BAC6EFB87D0953F8697EB6DFE485F434F34D959ACD74FED"
+  "result": ["0x30450221008D119BA6ABB97D5A541D0BD5649AA0DC35E00C19E5C381A15611CD38E933B18902201E76D713F7966A1F1BAC6EFB87D0953F8697EB6DFE485F434F34D959ACD74FED"]
 }
 ```
 
