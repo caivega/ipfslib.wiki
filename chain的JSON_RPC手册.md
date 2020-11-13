@@ -1266,6 +1266,8 @@ curl -X POST --data '{"params":["jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh","validated"
 - [jt_getCurrency](#jt_getCurrency)
 - [jt_getBalance](#jt_getBalance)
 - [jt_getTransactionCount](#jt_getTransactionCount)
+- [jt_getBlockByNumber](#jt_getBlockByNumber)
+- [jt_getTransactionByBlockNumberAndIndex](#jt_getTransactionByBlockNumberAndIndex)
 
 当请求链的状态时，最后一个默认区块参数决定区块的高度.
 
