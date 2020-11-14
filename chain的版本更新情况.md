@@ -1,5 +1,9 @@
-2020.11.13: 0.5.2-dev
+2020.11.13: 0.5.2-dev, 532476773efc3c9eb62149b63b45bdcc11698cff
   * 增加启动参数 -verify, 默认为false, 直接装载快照，启动时不一一验证区块，当设置为true时，会像以前一样，启动时会从0开始一一装载并验证区块
   * 增加检测节点及共识运行负载情况，实时调节交易处理速率，保持区块链共识稳定性
   * 增加reset功能，当时判断规则为超过6个区块没有响应，节点就会进行reset操作，重新加入共识网络（因为第二项功能现在加的比较给力，导致很难还原出这个需要reset的功能，建议多测测这一块。。。)
   * 增加订阅account及token(现在只有coin)的功能，文档已经更新（见wiki右边chain rpc文档），例如jt_subscribe["account", "jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh"], jt_subscribe["token", "TEST"]等
+
+2020.11.14: 0.5.2-dev, 08f624bda6c39b21a02e336ee606557b0a9acad2
+  * fixed the bugs, [#123](https://github.com/caivega/ipfslib/issues/123), [#121](https://github.com/caivega/ipfslib/issues/121), [#119](https://github.com/caivega/ipfslib/issues/119), [#118](https://github.com/caivega/ipfslib/issues/118), [#106](https://github.com/caivega/ipfslib/issues/106), [#105](https://github.com/caivega/ipfslib/issues/105), [#102](https://github.com/caivega/ipfslib/issues/102), [#101](https://github.com/caivega/ipfslib/issues/101)
+  * 重构了RPC接口及Websocket接口对参数类型与内容的验证部分相关代码
