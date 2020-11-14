@@ -4,6 +4,7 @@
   * 增加reset功能，当时判断规则为超过6个区块没有响应，节点就会进行reset操作，重新加入共识网络（因为第二项功能现在加的比较给力，导致很难还原出这个需要reset的功能，建议多测测这一块。。。)
   * 增加订阅account及token(现在只有coin)的功能，文档已经更新（见wiki右边chain rpc文档），例如jt_subscribe["account", "jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh"], jt_subscribe["token", "TEST"]等
 
-2020.11.14: 0.5.2-dev, 08f624bda6c39b21a02e336ee606557b0a9acad2
+2020.11.14: 0.5.2-dev, c707d4ada0df82b5cca5d270befda7df3b3a6213
   * fixed the bugs, [#123](https://github.com/caivega/ipfslib/issues/123), [#121](https://github.com/caivega/ipfslib/issues/121), [#119](https://github.com/caivega/ipfslib/issues/119), [#118](https://github.com/caivega/ipfslib/issues/118), [#106](https://github.com/caivega/ipfslib/issues/106), [#105](https://github.com/caivega/ipfslib/issues/105), [#102](https://github.com/caivega/ipfslib/issues/102), [#101](https://github.com/caivega/ipfslib/issues/101)
   * 重构了RPC接口及Websocket接口对参数类型与内容的验证部分相关代码
+  * 解决了同步时节点异常关闭导致的快照不完整后，后续同步区块验证不过的问题
