@@ -944,6 +944,22 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_getTransactionReceipt","param
 ##### Example 例子
 
 ```js
+{
+    "jsonrpc": "2.0",
+    "method": "jt_sign",
+    "params": [
+        {
+            "from": "jNA76Qd59NroA4F4Lkzj3a9xcQJ2e5JRzT",
+            "secret": "saaT8MmD356s83EtbugoGL4mwu21F",
+            "message": "0xdeadbeaf"
+        }
+    ],
+    "id": 1
+}
+```
+或者
+
+```js
 // Request 请求
 curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sign","params":[{"from":"root","message":"0xdeadbeaf"}],"id":1}' http://localhost:7545/v1/jsonrpc
 
