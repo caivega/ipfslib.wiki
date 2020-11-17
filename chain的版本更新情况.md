@@ -8,3 +8,6 @@
   * fixed the bugs, [#123](https://github.com/caivega/ipfslib/issues/123), [#121](https://github.com/caivega/ipfslib/issues/121), [#119](https://github.com/caivega/ipfslib/issues/119), [#118](https://github.com/caivega/ipfslib/issues/118), [#106](https://github.com/caivega/ipfslib/issues/106), [#105](https://github.com/caivega/ipfslib/issues/105), [#102](https://github.com/caivega/ipfslib/issues/102), [#101](https://github.com/caivega/ipfslib/issues/101)
   * 重构了RPC接口及Websocket接口对参数类型与内容的验证部分相关代码
   * 解决了同步时节点异常关闭导致的快照不完整后，后续同步区块验证不过的问题
+
+2020.11.17: 0.5.2-dev, e3e58bf7c657ad1956c433aac6ceaf92ef6441f9
+  * fixed the bugs, [#102](https://github.com/caivega/ipfslib/issues/102), [#61](https://github.com/caivega/ipfslib/issues/61), [#127](https://github.com/caivega/ipfslib/issues/127), [#129](https://github.com/caivega/ipfslib/issues/129), [#128](https://github.com/caivega/ipfslib/issues/128)
