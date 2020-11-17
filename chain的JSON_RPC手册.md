@@ -262,9 +262,9 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_accounts","params":[],"id":1}
 
 ##### Parameters 参数
 
-1. `STRING` -  所要查询的代币符号
-2. `STRING` - 可省略，所要查询的代币的发行地址
-3. `QUANTITY|TAG` - 可省略，详见 [默认区块参数](#the-default-block-parameter)
+1. `STRING|SYMBOL` -  所要查询的代币符号
+2. `STRING|ISSUER` - 可省略，所要查询的代币的发行地址
+3. `QUANTITY|TAG` - 可省略，详见 [默认区块参数](#the-default-block-parameter)。但如果参数`2. `STRING|ISSUER``存在，则不可省略。
 
 ```js
 params: [
