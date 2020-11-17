@@ -339,10 +339,10 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_blockNumber","params":[],"id"
 
 ##### Parameters 参数
 
-1. `DATA` - 所要查询余额的地址或昵称
-2. `STRING` - 可省略，所要查询的代币符号
-3. `STRING` - 可省略，所要查询的代币的发行地址
-4. `QUANTITY|TAG` - 可省略，详见 [默认区块参数](#the-default-block-parameter)
+1. `DATA|ADDRESS|NICKNAME` - 所要查询余额的地址或昵称
+2. `STRING|SYMBOL` - 可省略，所要查询的代币符号
+3. `STRING|ISSUER` - 可省略，所要查询的代币的发行地址
+4. `QUANTITY|TAG` - 可省略，详见 [默认区块参数](#the-default-block-parameter)。但如果参数3. `STRING|ISSUER`存在，则不可省略。
 
 ```js
 params: [
