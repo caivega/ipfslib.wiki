@@ -63,10 +63,13 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_version","params":[],"id":1}'
 ##### Parameters 参数
 
 1. 选择使用的非对称加密方法，可选参数，默认支持ECDSA，当前支持三种，ECDSA(ecdsa), Ed25519(ed25519)及SM2(sm2)
+
+```js
 每种格式如下：
 ECDSA: "ECDSA", "ecdsa", "Ecdsa"
 Ed25519: "ED25519", "ed25519", "Ed25519"
 SM2: "SM2", "sm2", "Sm2"
+```
 
 ```js
 params: []
