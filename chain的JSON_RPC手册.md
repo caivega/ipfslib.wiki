@@ -1218,6 +1218,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"jt_sendRawTransaction","params":
 wscat --connect ws://localhost:7545/v1/subscribe
 > {"id":0,"method":"jt_subscribe","params":["block"]}
 或
+> {"id":0,"method":"jt_subscribe","params":["tx"]}
 > {"id":0,"method":"jt_subscribe","params":["account", "jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh"]}
 > {"id":0,"method":"jt_subscribe","params":["token", "TEST"]}
 
