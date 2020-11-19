@@ -11,3 +11,8 @@
 
 2020.11.17: 0.5.2-dev, e3e58bf7c657ad1956c433aac6ceaf92ef6441f9
   * fixed the bugs, [#102](https://github.com/caivega/ipfslib/issues/102), [#61](https://github.com/caivega/ipfslib/issues/61), [#127](https://github.com/caivega/ipfslib/issues/127), [#129](https://github.com/caivega/ipfslib/issues/129), [#128](https://github.com/caivega/ipfslib/issues/128)
+
+2020.11.17: 0.5.2-dev, ee548d5d7391ab9a57d03833585ac892bc556bfb
+  * fixed the bugs, [#125](https://github.com/caivega/ipfslib/issues/125)
+  * 重构了银关，理顺了底层币与发行币的帐本结构及发行相关的代码     
+    > 现在底层币与发行币，都可以通过jt_getCurrency查询币及其发行情况，同时在genesis block可以定义底层币的属性
