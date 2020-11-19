@@ -1237,8 +1237,7 @@ wscat --connect ws://localhost:7545/v1/subscribe
 
 ##### Parameters 参数
 
-1. `STRING` - 取消订阅内容，可为block, tx二者之一
-2. `INT`    - (可选) 取消订阅内容里某个订阅id, 与订阅时请求的id相同
+1. `STRING` - 取消订阅内容，可为block, tx, token或者account四者之一
 
 ##### Returns 返回值
 
