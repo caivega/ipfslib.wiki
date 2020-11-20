@@ -17,3 +17,6 @@
   * 重构了银关，理顺了底层币与发行币的帐本结构及发行相关的代码     
     > 现在底层币与发行币，都可以通过jt_getCurrency查询币及其发行情况，同时在genesis block可以定义底层币的属性
   * 修复reset consensus发现的问题，待测试验证
+
+2020.11.20: 0.5.3-dev, 01144904871165163470ef1beb778afe9adf3c89
+  * 完善subscribe功能，关于这个功能，具体可以了解 [#131](https://github.com/caivega/ipfslib/issues/131) 
