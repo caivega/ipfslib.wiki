@@ -18,5 +18,6 @@
     > 现在底层币与发行币，都可以通过jt_getCurrency查询币及其发行情况，同时在genesis block可以定义底层币的属性
   * 修复reset consensus发现的问题，待测试验证
 
-2020.11.20: 0.5.3-dev, 01144904871165163470ef1beb778afe9adf3c89
+2020.11.20: 0.5.3-dev, 4727458b5547b7e8226c76e5c486b91c5f0ea551
+  * fixed the bugs, [#17](https://github.com/caivega/ipfslib/issues/17)
   * 完善subscribe功能，关于这个功能，具体可以了解 [#131](https://github.com/caivega/ipfslib/issues/131) 
