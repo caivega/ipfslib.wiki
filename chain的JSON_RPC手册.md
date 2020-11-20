@@ -24,6 +24,7 @@
 		* [jt_sendRawTransaction](#jt_sendRawTransaction)
 		* [jt_subscribe](#jt_subscribe)
 		* [jt_unsubscribe](#jt_unsubscribe)
+		* [jt_listSubscribe](#jt_listSubscribe)
   	- [JSON RPC API Reference](#json-rpc-api-reference) 
   	- [默认区块参数](#the-default-block-parameter)
 
@@ -1237,7 +1238,8 @@ wscat --connect ws://localhost:7545/v1/subscribe
 
 ##### Parameters 参数
 
-1. `STRING` - 取消订阅内容，可为block, tx, token或者account四者之一
+1. `STRING` - 订阅内容，可为block, tx, token及account四者之一
+2. `STRING` - 订阅参数，可选，当前为兼容以前，只有新的token及account有参数
 
 ##### Returns 返回值
 
@@ -1251,7 +1253,32 @@ wscat --connect ws://localhost:7545/v1/subscribe
 > {"id":1,"method":"jt_unsubscribe","params":["block", 0]}
 
 // Result 结果
-< {"id":1,"jsonrpc":"2.0","result":"done"}
+< {"id":1,"jsonrpc":"2.0","result":"block unsubscribed"}
+
+***
+
+#### <a name="jt_listSubscribe"></a>jt_listSubscribe 列出当前订阅列表
+
+列出当前订阅列表
+
+##### Parameters 参数
+
+1. `STRING` - 订阅内容列表，无则为所有的订阅内容，列表内容可为block, tx, token及account
+
+##### Returns 返回值
+
+`ARRAY`: 返回订阅列表及参数信息
+
+##### Example 例子
+
+```js
+// Request 请求
+wscat --connect ws://localhost:7545/v1/subscribe
+> {"id":1,"method":"jt_listSubscribe","params":[]}
+> {"id":1,"method":"jt_listSubscribe","params":["token", "account"]}
+
+// Result 结果
+< {"id":1,"jsonrpc":"2.0","result":["block", "tx", "token TEST,ABC", "account jHb9CJAWyB4jr91VRWn96DkukG4bwdtyTh"]}
 
 ```
 
