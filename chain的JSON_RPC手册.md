@@ -1255,6 +1255,8 @@ wscat --connect ws://localhost:7545/v1/subscribe
 // Result 结果
 < {"id":1,"jsonrpc":"2.0","result":"block unsubscribed"}
 
+```
+
 ***
 
 #### <a name="jt_listSubscribe"></a>jt_listSubscribe 列出当前订阅列表
