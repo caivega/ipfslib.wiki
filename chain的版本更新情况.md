@@ -21,3 +21,6 @@
 2020.11.20: 0.5.3-dev, 4727458b5547b7e8226c76e5c486b91c5f0ea551
   * fixed the bugs, [#17](https://github.com/caivega/ipfslib/issues/17)
   * 完善subscribe功能，关于这个功能，具体可以了解 [#131](https://github.com/caivega/ipfslib/issues/131) 
+
+2020.11.23: 0.5.3-dev, 929ee3bec363e330cbbc8afa2c96ff2bfa9f4cbc
+  * 修复reset consensus发现的问题，待测试验证
