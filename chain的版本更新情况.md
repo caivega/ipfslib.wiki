@@ -24,3 +24,6 @@
 
 2020.11.23: 0.5.3-dev, 929ee3bec363e330cbbc8afa2c96ff2bfa9f4cbc
   * 修复reset consensus发现的问题，待测试验证
+
+2020.11.24: 0.5.3-dev, 3e0bc7042e5984d3ecab3c1f5c11509c0f116ed6
+  * 修复reset consensus发现的问题，待测试验证
