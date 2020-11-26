@@ -27,3 +27,7 @@
 
 2020.11.24: 0.5.3-dev, 3e0bc7042e5984d3ecab3c1f5c11509c0f116ed6
   * 修复reset consensus发现的问题，待测试验证
+
+2020.11.26: 0.5.3-dev, c28c5dec9061f6eaf693d62c3c16df9cac3988d3
+  * 完善subscribe功能的all及local币的支持，具体见 [#131](https://github.com/caivega/ipfslib/issues/131) 
+  * 修复websocket的有些请求出错没有返回的问题
