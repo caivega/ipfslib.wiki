@@ -1,3 +1,6 @@
+    
+Edit mode: 
+Markdown
 ## 连接方法
 ### RPC
 命令行参数
@@ -36,8 +39,13 @@ URL: ws://{wsaddr}:{wsport}/v1/subscribe
 
   * -verify, 默认为false, 直接装载快照，启动时不一一验证区块，当设置为true时，会像以前一样，启动时会从0开始一一装载并验证区块
 
+### 指定chain能打开的最大文件数
+设得大些，避免节点在非共识状态下，被大量交易（每个交易都有一个http链接，会占用文件）冲垮。
+  
+命令行参数：
+  * ulimit -HSn 320000
+  
 ### 启动命令实例
-```
-./skywell.chain -code="SWT" -rpc -rpcaddr="0.0.0.0" -rpcport=9545 -ws -wsaddr="0.0.0.0" -wsport=9546 -manage -manageaddr="0.0.0.0" -log_level=2 -log_to_ws -log_wsaddr="0.0.0.0" -log_wsport=5142 -log_ws_crossdomain="*"
-```
-
+ ```
+ ./skywell.chain -code="SWT" -rpc -rpcaddr="0.0.0.0" -rpcport=9545 -ws -wsaddr="0.0.0.0" -wsport=9546 -manage -manageaddr="0.0.0.0" -log_level=2 -log_to_ws -log_wsaddr="0.0.0.0" -log_wsport=5142 -log_ws_crossdomain="*"
+ ```
