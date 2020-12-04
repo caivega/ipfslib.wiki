@@ -1,10 +1,7 @@
 #### S Success
 > Success
 
-错误代码 | 错误简码 | 错误详细信息 |
-|:------------- |:------------|:-------------|
-0 | TesSUCCESS | The transaction was applied. |
-
+0 **TesSUCCESS** ``The transaction was applied.``
 
 #### C Claim: 100 .. 159
 > Success, but does not achieve optimal result.
