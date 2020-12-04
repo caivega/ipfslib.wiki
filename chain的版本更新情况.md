@@ -34,3 +34,6 @@
 
 2020.11.30: 0.5.3-dev, b8b3a47bbb6a950fe6b30c5840ef3521eb3046b9
   * 修复节点不论什么原因处于非共识状态时，交易处理与发送网络消息将尽量不影响其他节点，以保证整个网络的稳定性
+
+2020.12.04: 0.5.3-dev, c4ea988576d56f7dd021956ae488a82d0a37ed80
+  * fixed the bugs, [#133](https://github.com/caivega/ipfslib/issues/133), [#134](https://github.com/caivega/ipfslib/issues/134), [#136](https://github.com/caivega/ipfslib/issues/136)
