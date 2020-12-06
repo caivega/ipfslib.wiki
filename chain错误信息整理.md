@@ -185,9 +185,11 @@
 
 -270 **TemBAD_TICK_SIZE** ``Malformed: Tick size out of range.``
 
--269 **TemUNCERTAIN** ``In process of determining result. Never returned.``
+-269 **TemBAD_PARAMETER** ``Malformed: bad parameter.``
 
--268 **TemUNKNOWN** ``The transactions requires logic not implemented yet.``
+-268 **TemUNCERTAIN** ``In process of determining result. Never returned.``
+
+-267 **TemUNKNOWN** ``The transactions requires logic not implemented yet.``
 
 -250 **TemVALUE_NOT_POSITIVE_INT** ``The value must be positive integer.``
 
