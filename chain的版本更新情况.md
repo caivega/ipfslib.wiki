@@ -40,3 +40,6 @@
 
 2020.12.05: 0.5.3-dev, ee7cce7b3503965e6eb8a637dae9989b79d6ffa7
   * fixed the bugs, [#20](https://github.com/caivega/ipfslib/issues/20)
+
+2020.12.07: 0.5.3-dev, 4bf84706d7386af784899a6678814ed8f7a8a74a
+  * fixed the bugs, [#50](https://github.com/caivega/ipfslib/issues/50), [#55](https://github.com/caivega/ipfslib/issues/55)
