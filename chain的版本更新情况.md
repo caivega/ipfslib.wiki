@@ -43,3 +43,4 @@
 
 2020.12.07: 0.5.3-dev, 4bf84706d7386af784899a6678814ed8f7a8a74a
   * fixed the bugs, [#50](https://github.com/caivega/ipfslib/issues/50), [#55](https://github.com/caivega/ipfslib/issues/55)
+  * 修复有时交易处理信息不返回或者返回比较慢的问题
