@@ -48,7 +48,8 @@
 2020.12.08: 0.5.3-dev, 908883e888359c62d84ae208687013680625d077
   * fixed the bugs, [#137](https://github.com/caivega/ipfslib/issues/137)
 
-2020.12.09：0.5.3-dev, d9ba3ba43c1751b1c1d6136144dd573cdb3f3366
+2020.12.09：0.5.3-dev, e13440cfe317f8e64723aeb598f88d522012696f
   * fixed the bugs, [#94](https://github.com/caivega/ipfslib/issues/94), [#138](https://github.com/caivega/ipfslib/issues/138)
   * 修复subscribe与unsubscribe返回响应信息及参数验证问题
   * 增加区块交易数平滑处理算法，交易在区块间分布更加合理
+  * 增加日期到jt_version返回的版本号中，例如"v0.5.3 dev-20201209"
