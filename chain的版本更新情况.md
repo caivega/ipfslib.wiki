@@ -47,3 +47,7 @@
 
 2020.12.08: 0.5.3-dev, 908883e888359c62d84ae208687013680625d077
   * fixed the bugs, [#137](https://github.com/caivega/ipfslib/issues/137)
+
+2020.12.09：0.5.3-dev, 13925c739cf0a22689caae16228da3e95fd0b643
+  * fixed the bugs, [#94](https://github.com/caivega/ipfslib/issues/94)
+  * 修复subscribe与unsubscribe返回响应信息及参数验证问题
