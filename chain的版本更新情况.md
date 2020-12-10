@@ -55,4 +55,5 @@
   * 增加日期到jt_version返回的版本号中，例如"v0.5.3 dev-20201209"
 
 2020.12.10: 0.5.3-dev, 89558e87823961a73c9ecfef5811cca5f8750f89
+  * fixed the bugs, [#139](https://github.com/caivega/ipfslib/issues/139)
   * 增加程序自身hash(sha1)到jt_version返回的版本信息中,并改成返回version的JSON格式
