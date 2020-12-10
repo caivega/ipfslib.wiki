@@ -54,6 +54,6 @@
   * 增加区块交易数平滑处理算法，交易在区块间分布更加合理
   * 增加日期到jt_version返回的版本号中，例如"v0.5.3 dev-20201209"
 
-2020.12.10: 0.5.3-dev, 89558e87823961a73c9ecfef5811cca5f8750f89
+2020.12.10: 0.5.3-dev, 13609a6bc8b38d85f0f2e2824dae6714819b5233
   * fixed the bugs, [#139](https://github.com/caivega/ipfslib/issues/139)
-  * 增加程序自身hash(sha1)到jt_version返回的版本信息中,并改成返回version的JSON格式
+  * 增加程序自身hash(sha1)到jt_version返回的版本信息中,并增加返回version的JSON格式(当请求参数非空且为["json"]时)
