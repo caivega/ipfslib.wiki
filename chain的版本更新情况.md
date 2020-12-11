@@ -57,3 +57,6 @@
 2020.12.10: 0.5.3-dev, 13609a6bc8b38d85f0f2e2824dae6714819b5233
   * fixed the bugs, [#139](https://github.com/caivega/ipfslib/issues/139)
   * 增加程序自身hash(sha1)到jt_version返回的版本信息中,并增加返回version的JSON格式(当请求参数非空且为["json"]时)
+
+2020.12.11: 0.5.3-dev, f5ee6f87b274b34c1ac9a550dfc27ef8e8c790ef
+  * fixed the bugs, [#145](https://github.com/caivega/ipfslib/issues/145)
