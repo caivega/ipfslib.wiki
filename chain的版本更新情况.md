@@ -60,3 +60,6 @@
 
 2020.12.11: 0.5.3-dev, f5ee6f87b274b34c1ac9a550dfc27ef8e8c790ef
   * fixed the bugs, [#145](https://github.com/caivega/ipfslib/issues/145)
+
+2020.12.14: 0.5.3-dev, 9a4534fab8c03280fb2ff7792b1aa5a9c6d600ed
+  * 参考新的[返回错误格式](https://github.com/caivega/ipfslib/wiki/%E8%BF%94%E5%9B%9E%E9%94%99%E8%AF%AF%E4%BF%A1%E6%81%AF%E6%A0%BC%E5%BC%8F)，更新了rpc错误返回格式以试用
