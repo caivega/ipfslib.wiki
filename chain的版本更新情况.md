@@ -63,3 +63,6 @@
 
 2020.12.14: 0.5.3-dev, 9a4534fab8c03280fb2ff7792b1aa5a9c6d600ed
   * 参考新的[返回错误格式](https://github.com/caivega/ipfslib/wiki/%E8%BF%94%E5%9B%9E%E9%94%99%E8%AF%AF%E4%BF%A1%E6%81%AF%E6%A0%BC%E5%BC%8F)，更新了rpc错误返回格式以试用
+
+2020.12.15: 0.5.3-dev, 6f1c7784362ef2ca7245c0ad9cca4cc195e2a57d
+  * 按[接口调用中底层币及代币数值表示 #148](https://github.com/caivega/ipfslib/issues/148)更新了一个版本试用
