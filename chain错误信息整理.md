@@ -76,19 +76,17 @@
 
 151 **TecINSUFF_BALANCE** ``The balance is not enough to complete the transaction.``
 
-152 **TecINSUFF_FEE** ``The fee is too low to complete the transaction.``
+152 **TecINSUFF_TOKEN_BALANCE** ``The balance of the token is not enough to complete the transaction.``
 
-153 **TecINSUFF_TOKEN_BALANCE** ``The balance of the token is not enough to complete the transaction.``
+153 **TecTOKEN_NOT_EXIST** ``The token symbol in "value" parameter doesn't exist.``
 
-154 **TecTOKEN_NOT_EXIST** ``The token symbol in "value" parameter doesn't exist.``
+154 **TecTOKEN_NOT_MINEABLE** ``The token is not mineable.``
 
-155 **TecTOKEN_NOT_MINEABLE** ``The token is not mineable.``
+155 **TecTOKEN_NOT_BURNABLE** ``The token is not burnable.``
 
-156 **TecTOKEN_NOT_BURNABLE** ``The token is not burnable.``
+156 **TecBLOCK_HASH_NOT_EXIST** ``The block hash doesn't exist.``
 
-157 **TecBLOCK_HASH_NOT_EXIST** ``The block hash doesn't exist.``
-
-158 **TecBLOCK_NUMBER_NOT_EXIST** ``The block number doesn't exist.``
+157 **TecBLOCK_NUMBER_NOT_EXIST** ``The block number doesn't exist.``
 
 	
 #### L Local error: -399 .. -300
