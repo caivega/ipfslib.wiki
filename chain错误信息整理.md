@@ -291,7 +291,7 @@
 -174 **TefSYMBOL_USED** ``Symbol has been used.``
 
 -173 **TefBAD_TRANSACTION** ``Transaction in unexpected state.``
-
+
 #### R Retry: -99 .. -1
 > Prior application of another, possibly non-existant, another transaction could allow this transaction to succeed.
 
