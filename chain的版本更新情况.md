@@ -71,5 +71,6 @@
   * 解决压力测试中rpc不响应问题
   * 增加更详细的接口调用相关日志
 
-2020.12.18: 0.5.3-dev, 8ce9358a9c2549310e17d23166c2e9c71bd55e3d
+2020.12.18: 0.5.3-dev, 5e33e78601f0e714aaaffdfa527c74bfd553f107
   * 解决压力测试中rpc不响应及交易处理死锁问题
+  * fixed the bugs, [#150](https://github.com/caivega/ipfslib/issues/150)
