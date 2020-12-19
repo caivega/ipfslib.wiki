@@ -75,5 +75,5 @@
   * 解决压力测试中rpc不响应及交易处理死锁问题
   * fixed the bugs, [#150](https://github.com/caivega/ipfslib/issues/150)
 
-2020.12.19: 0.5.3-dev, 0cf063fe62e3f47bb41677bb4b60092415314b7f
+2020.12.19: 0.5.3-dev, 49d38d4b40e8ddaaac5f2f37a4e738a6fd75837a
   * 修复退出共识的节点在压力测试下无法再进入共识状态的问题
