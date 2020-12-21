@@ -3,6 +3,11 @@
 
 0 **TesSUCCESS** ``The transaction was applied.``
 
+#### D Defined
+> Defined
+
+1000 **TedCOMPOUND** ``The compound error.``
+
 #### C Claim: 100 .. 159
 > Success, but does not achieve optimal result.
 
