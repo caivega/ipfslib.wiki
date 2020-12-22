@@ -81,3 +81,6 @@
 2020.12.20: 0.5.3-dev, 6c8cb2a47ebd62cacb9c70cd68c0db46d7dff784
   * 修复退出共识的节点在压力测试下无法同步区块的问题
 
+2020.12.22: 0.5.3-dev, 4d79cede520d8eb6752703f588cd4a9b83370d91
+  * fixed the bugs, [#149](https://github.com/caivega/ipfslib/issues/149), [#151](https://github.com/caivega/ipfslib/issues/151)
+  * 增加更详细的同步相关的日志
