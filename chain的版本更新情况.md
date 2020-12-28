@@ -96,4 +96,4 @@
   * 降低大量交易积压时候占用内存及相关资源使用量
 
 2020.12.28: 0.5.3-dev, 2d55b2941a775a8c090b9039d57ef805dba3c516
-  * new version rpc format, more detail about the new format [#135](https://github.com/caivega/ipfslib/issues/135)
+  * 新版本rpc格式, 更多关于新版本rpc格式讨论见 [#135](https://github.com/caivega/ipfslib/issues/135)
