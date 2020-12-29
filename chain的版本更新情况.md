@@ -99,5 +99,6 @@
   * 新版本rpc格式, 更多关于新版本rpc格式讨论见 [#135](https://github.com/caivega/ipfslib/issues/135)
   * fixed the bugs, [#154](https://github.com/caivega/ipfslib/issues/154), [#155](https://github.com/caivega/ipfslib/issues/155), [#158](https://github.com/caivega/ipfslib/issues/158), [#159](https://github.com/caivega/ipfslib/issues/159)
 
-2020.12.29: 0.5.3-dev, 549e506fdf4556bc9bfd675559fd201421bd3036
+2020.12.29: 0.5.3-dev, e6b44577a82873fc39752544df05f0d922af079f
   * fixed the bugs, [#160](https://github.com/caivega/ipfslib/issues/160), [#157](https://github.com/caivega/ipfslib/issues/157)
+  * fixed the bugs, [#156](https://github.com/caivega/ipfslib/issues/156), [#161](https://github.com/caivega/ipfslib/issues/161)
