@@ -125,7 +125,7 @@
 
 -386 **TelINSUF_FUND** ``Fund insufficient.``
 
--385 **TelEXCEED_MAXIMUM ** ``Cannot exceed the maximum total supply number.``
+-385 **TelEXCEED_MAXIMUM** ``Cannot exceed the maximum total supply number.``
 
 #### M Malformed: -299 .. -200
 > Transaction corrupt.
