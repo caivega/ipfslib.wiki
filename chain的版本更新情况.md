@@ -106,6 +106,7 @@
 2020.12.30: 0.5.3-dev, a4d79e9198c743015b3b0ba55282915316d70d72
   * fixed the bugs, [#162](https://github.com/caivega/ipfslib/issues/162)
 
-2020.12.31: 0.5.3-dev, 72973ab08899c404ac4998f2e79c8b5fac0e199e
+2020.12.31: 0.5.3-dev, 6878ac22309b89ed8ce8f58b6d76e101e878082d
   * 再次修复退出共识的节点在压力测试下无法同步区块的问题, 待验证
   * 重构数值表示部分代码，以便支持多于64位的数值表示，比如256位的
+  * fixed the bugs, [#164](https://github.com/caivega/ipfslib/issues/164)
