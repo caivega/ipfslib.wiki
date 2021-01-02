@@ -1,6 +1,6 @@
 见右边wiki列表（SideBar）
 
-#目录
+# 目录
 
 * [Home](./Home)
 * [chain的JSON_RPC手册](./chain的JSON_RPC手册)
