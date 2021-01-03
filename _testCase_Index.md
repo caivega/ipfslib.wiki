@@ -1,13 +1,13 @@
 # 测试用例目录
 
-## ERR
+## 故障测试
 * [ERR_RAS](./_testCase_ERR_RAS)
 * [ERR_Inject](./_testCase_ERR_Inject)
 
-## CONS
+## 共识机制测试
 * [CONS_Consensus](./_testCase_CONS_Consensus)
 
-## CMPT
+## 兼容性测试
 * [CMPT_RHEL](./_testCase_CMPT_RHEL)
 * [CMPT_SUSE](./_testCase_CMPT_SUSE)
 * [CMPT_Ubuntu](./_testCase_CMPT_Ubuntu)
@@ -15,17 +15,20 @@
 * [CMPT_Win](./_testCase_CMPT_Win)
 * [CMPT_HW](./_testCase_CMPT_HW)
 
-## PFMC
+## 性能测试
 * [PFMC_DiffHW](./_testCase_PFMC_DiffHW)
 * [PFMC_SameHW](./_testCase_PFMC_SameHW)
 
-## INTR
+## 接口交互测试
 * [INTR_Send](./_testCase_INTR_Send)
 * [INTR_Issue](./_testCase_INTR_Issue)
 * [INTR_SendIssue](./_testCase_INTR_SendIssue)
 
-## FCJT
-* [FCJT_sendTransaction](./_testCase_FCJT_sendTransaction)
+## 接口功能测试_jt
+* [FCJT_sendTransaction_原生币](./_testCase_FCJT_sendTransaction_nativeCoin)
+* [FCJT_sendTransaction_代币](./_testCase_FCJT_sendTransaction_coin)
+* [FCJT_sendTransaction_sequence](./_testCase_FCJT_sendTransaction_sequence)
+* [FCJT_sendTransaction_参数数组](./_testCase_FCJT_sendTransaction_paramArray)
 * [FCJT_getTransactionByHash](./_testCase_FCJT_getTransactionByHash)
 * [FCJT_version](./_testCase_FCJT_version)
 * [FCJT_createAccount](./_testCase_FCJT_createAccount)
@@ -72,7 +75,7 @@
 * [FCJT_encryptFile](./_testCase_FCJT_encryptFile)
 * [FCJT_decryptFile](./_testCase_FCJT_decryptFile)
 
-## FCSW
+## 接口功能测试_sw
 * [FCSW_uploadData](./_testCase_FCSW_uploadData)
 * [FCSW_downloadData](./_testCase_FCSW_downloadData)
 * [FCSW_removeData](./_testCase_FCSW_removeData)
@@ -82,11 +85,11 @@
 * [FCSW_unpinData](./_testCase_FCSW_unpinData)
 * [FCSW_nodeInfo](./_testCase_FCSW_nodeInfo)
 
-## SVT
+## 系统测试
 * [SVT_LowHW](./_testCase_SVT_LowHW)
 * [SVT_DiffHW](./_testCase_SVT_DiffHW)
 
-## CONF
+## 配置维护测试
 * [CONF_Install](./_testCase_CONF_Install)
 * [CONF_Maintain](./_testCase_CONF_Maintain)
 
