@@ -6,7 +6,6 @@
 * [chain的JSON_RPC手册](./chain的JSON_RPC手册)
 * [chain的使用手册](./chain的使用手册)
 * [chain的版本更新情况](./chain的版本更新情况)
-* [测试用例展示](./测试用例)
 * [测试用例](./_testCase_Index)
 * [chain错误信息整理](./chain错误信息整理)
 * [ipfslib的JSON_RPC手册](./ipfslib的JSON_RPC手册)
