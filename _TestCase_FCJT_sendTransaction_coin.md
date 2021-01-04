@@ -94,7 +94,7 @@
 |FCJT_sendTransaction<br>_000530|增发带issuer的可增发的本地代币，total_supply为正整数|**预置条件**`无`<br><br>**输入内容**`正确的增发参数：name、decimal、flags等参数和发行代币时一致，total_supply为正整数，格式可以是"100"也可以是"100/USD"`<br><br>**预期结果**`增发成功，余额变化正确`|
 |FCJT_sendTransaction<br>_000531|增发带issuer的可增发的本地代币_参数不一致|**预置条件**`无`<br><br>**输入内容**`name、decimal、flags等参数和发行代币时不一致`<br><br>**预期结果**`增发失败`|
 |FCJT_sendTransaction<br>_000532|增发带issuer的可增发的本地代币，total_supply为正小数，小数位数小于等于代币decimals|**预置条件**`无`<br><br>**输入内容**`正确的增发参数：name、decimal、flags等参数和发行代币时一致，total_supply为正小数，格式为"100.5/USD"，小数位数小于等于代币decimals，USD与symbol一致`<br><br>**预期结果**`增发成功，余额变化正确`|
-|FCJT_sendTransaction<br>_000533|增发带issuer的可增发的本地代币，total_supply为负数|**预置条件**`无`<br><br>**输入内容**`正确的增发参数：name、decimal、flags等参数和发行代币时一致，total_supply为负数`<br><br>**预期结果**`增发失败`|
+|<a name="FCJT_sendTransaction_000533"></a>FCJT_sendTransaction<br>_000533|增发带issuer的可增发的本地代币，total_supply为负数|**预置条件**`无`<br><br>**输入内容**`正确的增发参数：name、decimal、flags等参数和发行代币时一致，total_supply为负数`<br><br>**预期结果**`增发失败`|
 |FCJT_sendTransaction<br>_000534|销毁带issuer的可增发的本地代币|**预置条件**`无`<br><br>**输入内容**`尝试销毁代币，flags为销毁参数，total_supply为负数`<br><br>**预期结果**`销毁失败`|
 |FCJT_sendTransaction<br>_000535|增发带issuer的可增发的本地代币，total_supply为正小数，小数位数大于代币decimals|**预置条件**`无`<br><br>**输入内容**`正确的增发参数：name、decimal、flags等参数和发行代币时一致，total_supply为正小数，格式为"100.5/USD"，小数位数大于代币decimals，USD与symbol一致`<br><br>**预期结果**`增发失败`|
 |FCJT_sendTransaction<br>_000536|增发带issuer的可增发的本地代币，total_supply格式为“100.5/USD”或"100/USD"，但USD与symbol不一致|**预置条件**`无`<br><br>**输入内容**`正确的增发参数：name、decimal、flags等参数和发行代币时一致，total_supply格式为“100.5/USD”或"100/USD"，但USD与symbol不一致`<br><br>**预期结果**`增发失败`|
