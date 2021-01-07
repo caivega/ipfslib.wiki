@@ -123,3 +123,4 @@
 
 2021.01.07: 0.5.3-dev, 780c20d1a3245c4ed02491403b15d342c3ee8635
   * fixed the bugs, [#165](https://github.com/caivega/ipfslib/issues/165), [#167](https://github.com/caivega/ipfslib/issues/167), [#168](https://github.com/caivega/ipfslib/issues/168)
+  * 增加快速交易标志位，标志位为0x40000000，也即1073741824 
