@@ -34,7 +34,6 @@
 * [FCJT_createAccount](./_TestCase_FCJT_createAccount)
 * [FCJT_createWallet](./_TestCase_FCJT_createWallet)
 * [FCJT_getAccount](./_TestCase_FCJT_getAccount)
-* [FCJT_syncing](./_TestCase_FCJT_syncing)
 * [FCJT_blockNumber](./_TestCase_FCJT_blockNumber)
 * [FCJT_getBalance](./_TestCase_FCJT_getBalance)
 * [FCJT_getTransactionCount](./_TestCase_FCJT_getTransactionCount)
