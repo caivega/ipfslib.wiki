@@ -120,3 +120,6 @@
 2021.01.05: 0.5.3-dev, 90245c2115345d5b23c28d32bd1c74b980dac99a
   * 修复共识过程中验证区块的一个bug
   * 加强节点间通讯消息验证强度
+
+2021.01.07: 0.5.3-dev, 780c20d1a3245c4ed02491403b15d342c3ee8635
+  * fixed the bugs, [#165](https://github.com/caivega/ipfslib/issues/165), [#167](https://github.com/caivega/ipfslib/issues/167), [#168](https://github.com/caivega/ipfslib/issues/168)
