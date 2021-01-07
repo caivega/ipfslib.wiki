@@ -240,6 +240,8 @@
 
 -229 **TemINVALID_PARAMETER** ``Some parameter name is invalid.``
 
+-228 **TecINSUF_TOTAL_SUPPLY** ``Insufficient total supply to burn. ``
+
 #### F Failure: -199 .. -100
 > Transaction cannot succeed because of ledger state.
 
