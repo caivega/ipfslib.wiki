@@ -128,5 +128,5 @@
 2021.01.08: 0.5.3-dev, 11136a72e75c20ffdf5c78fe4389b191d9a037ed
   * 修复交易签名一致性验证的一个bug
 
-2021.01.11: 0.5.3-dev, a0a2cc1e4f8f4feeb830c2b3671355fb3ec03be5
+2021.01.11: 0.5.3-dev, 04c8f9a27b4f9ae2e0f7a74c592a900f7d5d8575
   * fixed the bugs, [#169](https://github.com/caivega/ipfslib/issues/169), [#166](https://github.com/caivega/ipfslib/issues/166)
