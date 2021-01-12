@@ -172,7 +172,7 @@
 
 -279 **TemDST_NEEDED** ``Destination not specified.``
 
--278 **TemINVALID** ``The transaction is ill-formed.``
+-278 **TemINVALID** ``Invalid.``
 
 -277 **TemINVALID_FLAG** ``The transaction has an invalid flag.``
 
