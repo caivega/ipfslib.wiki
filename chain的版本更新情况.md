@@ -131,5 +131,5 @@
 2021.01.11: 0.5.3-dev, 04c8f9a27b4f9ae2e0f7a74c592a900f7d5d8575
   * fixed the bugs, [#169](https://github.com/caivega/ipfslib/issues/169), [#166](https://github.com/caivega/ipfslib/issues/166)
 
-2021.01.12: 0.5.3-dev, 679f2c75fd4682a6e508f9ab066add57e289b40d
-  * fixed the bugs, [#170](https://github.com/caivega/ipfslib/issues/170)
+2021.01.12: 0.5.3-dev, 649501c0c61fff298082bcda58d5ab4e1a6a9c77
+  * fixed the bugs, [#170](https://github.com/caivega/ipfslib/issues/170), [#171](https://github.com/caivega/ipfslib/issues/171)
