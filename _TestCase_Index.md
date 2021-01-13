@@ -25,8 +25,15 @@
 * [INTR_SendIssue](./_TestCase_INTR_SendIssue)
 
 ## 接口功能测试_jt
-* [FCJT_sendTransaction_原生币](./_TestCase_FCJT_sendTransaction_nativeCoin)
-* [FCJT_sendTransaction_代币](./_TestCase_FCJT_sendTransaction_coin)
+* [FCJT_sendTransaction_转账](./_TestCase_FCJT_sendTransaction_转账)
+* [FCJT_sendTransaction_不可增发不可销毁的全局代币](./_TestCase_FCJT_sendTransaction_不可增发不可销毁的全局代币)
+* [FCJT_sendTransaction_可增发的全局代币](./_TestCase_FCJT_sendTransaction_可增发的全局代币)
+* [FCJT_sendTransaction_可销毁的全局代币](./_TestCase_FCJT_sendTransaction_可销毁的全局代币)
+* [FCJT_sendTransaction_既可增发又可销毁的全局代币](./_TestCase_FCJT_sendTransaction_既可增发又可销毁的全局代币)
+* [FCJT_sendTransaction_不可增发不可销毁的本地代币](./_TestCase_FCJT_sendTransaction_不可增发不可销毁的本地代币)
+* [FCJT_sendTransaction_可增发的本地代币](./_TestCase_FCJT_sendTransaction_可增发的本地代币)
+* [FCJT_sendTransaction_可销毁的本地代币](./_TestCase_FCJT_sendTransaction_可销毁的本地代币)
+* [FCJT_sendTransaction_既可增发又可销毁的本地代币](./_TestCase_FCJT_sendTransaction_既可增发又可销毁的本地代币)
 * [FCJT_sendTransaction_sequence](./_TestCase_FCJT_sendTransaction_sequence)
 * [FCJT_sendTransaction_参数数组](./_TestCase_FCJT_sendTransaction_paramArray)
 * [FCJT_getTransactionByHash](./_TestCase_FCJT_getTransactionByHash)
