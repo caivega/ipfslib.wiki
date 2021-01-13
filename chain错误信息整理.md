@@ -172,7 +172,7 @@
 
 -279 **TemDST_NEEDED** ``Destination not specified.``
 
--278 **TemINVALID** ``The transaction is ill-formed.``
+-278 **TemINVALID** ``Invalid.``
 
 -277 **TemINVALID_FLAG** ``The transaction has an invalid flag.``
 
@@ -238,7 +238,7 @@
 
 -230 **TemINVALID_BLOCK_NUMBER** ``The block number is invalid.``
 
--229 **TemINVALID_PARAMETER** ``Some parameter name is invalid.``
+-229 **TemINVALID_PARAMETER** ``Invalid parameter.``
 
 -228 **TecINSUF_TOTAL_SUPPLY** ``Insufficient total supply to burn.``
 
