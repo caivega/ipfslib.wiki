@@ -35,6 +35,7 @@
 |<a name="FCJT_sendTransaction_031090"></a>FCJT_sendTransaction<br>_031090|发行代币，可增发的全局代币，无效的decimals参数|**预置条件**` `<br><br>**输入内容**`decimals参数为一个无效的值，比如：sdfa、-23、0.5等`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_031100"></a>FCJT_sendTransaction<br>_031100|发行代币，可增发的全局代币，无效的total_supply参数|**预置条件**` `<br><br>**输入内容**`total_supply参数为一个无效的值，比如：adfa、-122、-1.5等`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_031110"></a>FCJT_sendTransaction<br>_031110|发行代币，可增发的全局代币，total_supply超过900兆（9后面带18个0）|**预置条件**` `<br><br>**输入内容**`total_supply参数格式为"100"或者"100/USD"，但总量超过900兆（9后面带18个0）`<br><br>**预期结果**`发行失败，返回相应提示`|
+|<a name="FCJT_sendTransaction_031120"></a>FCJT_sendTransaction<br>_021120|发行代币，不可增发不可销毁的全局代币，无效的type参数|**预置条件**` `<br><br>**输入内容**`type参数为非”IssueCoin“，比如：issuecoin、iSsueCoin、212332等`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_032010"></a>FCJT_sendTransaction<br>_032010|增发代币，可增发的全局代币，total_supply为正整数|**预置条件**` `<br><br>**输入内容**`正确的增发参数：name、decimal、flags等参数和发行代币时一致，total_supply为正整数，格式可以是"100"也可以是"100/USD"`<br><br>**预期结果**`增发成功，余额变化正确`|
 |<a name="FCJT_sendTransaction_032020"></a>FCJT_sendTransaction<br>_032020|增发代币，可增发的全局代币_参数不一致|**预置条件**` `<br><br>**输入内容**`name、decimal、flags等参数和发行代币时不一致`<br><br>**预期结果**`增发失败`|
 |<a name="FCJT_sendTransaction_032030"></a>FCJT_sendTransaction<br>_032030|增发代币，可增发的全局代币，total_supply为正小数，小数位数小于等于decimals|**预置条件**` `<br><br>**输入内容**`正确的增发参数：name、decimal、flags等参数和发行代币时一致，total_supply为正小数，格式为"100.5/USD"，小数位数小于等于代币decimals，USD与symbol一致`<br><br>**预期结果**`增发成功，余额变化正确`|
