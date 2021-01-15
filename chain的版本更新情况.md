@@ -136,3 +136,6 @@
 
 2021.01.13: 0.5.3-dev, 5aa567d27f68102434021e72cbd0bad2349ae99e
   * fixed the bugs, [#173](https://github.com/caivega/ipfslib/issues/173)
+
+2021.01.15: 0.5.3-dev, c552afbe3e28b9fbc03a884397d38562e4a77721
+  * 根据带宽限制交易的memo大小，以平衡交易处理与共识稳定之间的关系
