@@ -42,6 +42,7 @@
 * [FCJT_getAccount](./_TestCase_FCJT_getAccount)
 * [FCJT_blockNumber](./_TestCase_FCJT_blockNumber)
 * [FCJT_getBalance](./_TestCase_FCJT_getBalance)
+* [FCJT_getCurrency](./_TestCase_FCJT_getCurrency)
 * [FCJT_getTransactionCount](./_TestCase_FCJT_getTransactionCount)
 * [FCJT_getBlockTransactionCountByHash](./_TestCase_FCJT_getBlockTransactionCountByHash)
 * [FCJT_getBlockTransactionCountByNumber](./_TestCase_FCJT_getBlockTransactionCountByNumber)
