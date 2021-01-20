@@ -51,4 +51,4 @@
 |<a name="FCJT_sendTransaction_053060"></a>FCJT_sendTransaction<br>_053060|销毁代币，既可增发又可销毁的全局代币，total_supply格式为"100/USD"或"100.5/USD"，USD与symbol不一致|**预置条件**` `<br><br>**输入内容**`正确的销毁参数：name、decimal、flags等参数和发行代币时一致，total_supply格式为"-100/USD"或"-100.5/USD"，USD与symbol不一致`<br><br>**预期结果**`销毁失败`|
 |<a name="FCJT_sendTransaction_053070"></a>FCJT_sendTransaction<br>_053070|销毁代币，既可增发又可销毁的全局代币，销毁的代币数量大于可销毁的代币|**预置条件**` `<br><br>**输入内容**`销毁的代币数量大于可销毁的代币`<br><br>**预期结果**`销毁失败`|
 |<a name="FCJT_sendTransaction_053080"></a>FCJT_sendTransaction<br>_053080|销毁代币，既可增发又可销毁的全局代币，无效的type参数|**预置条件**` `<br><br>**输入内容**`type参数为非”IssueCoin“，比如：issuecoin、iSsueCoin、212332等`<br><br>**预期结果**`发行失败，返回相应提示`|
-|<a name="FCJT_sendTransaction_053090"></a>FCJT_sendTransaction<br>_053090|销毁代币，不存在的全局代币，flags为196608|**预置条件**` `<br><br>**输入内容**`symbol为不存在的代币，total_supply格式为"-100/USD"或"-100.5/USD"，flags为196608，local为false`<br><br>**预期结果**`销毁失败`|
+|<a name="FCJT_sendTransaction_053090"></a>FCJT_sendTransaction<br>_053090|销毁代币，不存在的全局代币，flags为196608|**预置条件**` `<br><br>**输入内容**`symbol为不存在的代币，total_supply格式为"-100"或"-100.5/USD"，flags为196608，local为false`<br><br>**预期结果**`销毁失败`|
