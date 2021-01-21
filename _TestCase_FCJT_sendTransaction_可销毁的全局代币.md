@@ -32,7 +32,7 @@
 |<a name="FCJT_sendTransaction_041060"></a>FCJT_sendTransaction<br>_041060|发行代币，可销毁的全局代币，无效的from参数|**预置条件**` `<br><br>**输入内容**`from参数为一个不存在的账户，比如：122、-sdfs等`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_041070"></a>FCJT_sendTransaction<br>_041070|发行代币，可销毁的全局代币，无效的name参数|**预置条件**` `<br><br>**输入内容**`name参数为一个无效的值，比如：很长的数字、很长的字符串`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_041080"></a>FCJT_sendTransaction<br>_041080|发行代币，可销毁的全局代币，无效的symbol参数|**预置条件**` `<br><br>**输入内容**`symbol参数为一个无效的值，比如：2332432、很长的字符串、被已有代币使用过的symbol等`<br><br>**预期结果**`发行失败，返回相应提示`|
-|<a name="FCJT_sendTransaction_041081"></a>FCJT_sendTransaction<br>_041081|发行代币，可销毁的全局代币，symbol长度边界值测试|**预置条件**` `<br><br>**输入内容**`测试长度为3和12的symbol，其他参数都有效`<br><br>**预期结果**`发行失败，返回相应提示`|
+|<a name="FCJT_sendTransaction_041081"></a>FCJT_sendTransaction<br>_041081|发行代币，可销毁的全局代币，symbol长度边界值测试|**预置条件**` `<br><br>**输入内容**`测试长度为3和12的symbol，其他参数都有效`<br><br>**预期结果**`发行成功`|
 |<a name="FCJT_sendTransaction_041090"></a>FCJT_sendTransaction<br>_041090|发行代币，可销毁的全局代币，无效的decimals参数|**预置条件**` `<br><br>**输入内容**`decimals参数为一个无效的值，比如：sdfa、-23、0.5等`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_041100"></a>FCJT_sendTransaction<br>_041100|发行代币，可销毁的全局代币，无效的total_supply参数|**预置条件**` `<br><br>**输入内容**`total_supply参数为一个无效的值，比如：adfa、-122、-1.5等`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_041110"></a>FCJT_sendTransaction<br>_041110|发行代币，可销毁的全局代币，total_supply超过900兆（9后面带18个0）|**预置条件**` `<br><br>**输入内容**`total_supply参数格式为"100"或者"100/USD"，但总量超过900兆（9后面带18个0）`<br><br>**预期结果**`发行失败，返回相应提示`|
