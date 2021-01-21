@@ -30,6 +30,7 @@
 |<a name="FCJT_sendTransaction_071030"></a>FCJT_sendTransaction<br>_071030|发行代币，可增发的本地代币，发行量为正小数，小数位数大于decimals|**预置条件**` `<br><br>**输入内容**`正确的发币参数，发行量为正小数，total_supply格式是"100.5/USD"，小数位数大于decimals，但USD与symbol一致`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_071040"></a>FCJT_sendTransaction<br>_071040|发行代币，可增发的本地代币，发行量为负数|**预置条件**` `<br><br>**输入内容**`正确的发币参数，但是发行量是负数，total_supply格式为“-100”或“-100.5/USD”`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_071050"></a>FCJT_sendTransaction<br>_071050|发行代币，可增发的本地代币，total_supply格式是"100.5/USD"或"100/USD"，但USD与symbol不一致|**预置条件**` `<br><br>**输入内容**`正确的发币参数，total_supply格式可以是"100"也可以是"100/USD"，但USD与symbol不一致`<br><br>**预期结果**`发行失败，返回相应提示`|
+|<a name="FCJT_sendTransaction_071051"></a>FCJT_sendTransaction<br>_071051|发行代币，可增发的本地代币，total_supply格式是"100/USD/issuer"|**预置条件**` `<br><br>**输入内容**`正确的发币参数，total_supply格式是"100/USD/issuer"，issuer是钱包地址或任意字符串`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_071060"></a>FCJT_sendTransaction<br>_071060|发行代币，可增发的本地代币，无效的from参数|**预置条件**` `<br><br>**输入内容**`from参数为一个不存在的账户，比如：122、-sdfs等`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_071070"></a>FCJT_sendTransaction<br>_071070|发行代币，可增发的本地代币，无效的name参数|**预置条件**` `<br><br>**输入内容**`name参数为一个无效的值，比如：很长的数字、很长的字符串`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_071080"></a>FCJT_sendTransaction<br>_071080|发行代币，可增发的本地代币，无效的symbol参数|**预置条件**` `<br><br>**输入内容**`symbol参数为一个无效的值，比如：2332432、很长的字符串、被已有代币使用过的symbol等`<br><br>**预期结果**`发行失败，返回相应提示`|
