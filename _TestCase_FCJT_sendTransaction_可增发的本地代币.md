@@ -24,7 +24,7 @@
 |<a name="FCJT_sendTransaction_070570"></a>FCJT_sendTransaction<br>_070570|发起带无效fee的交易，可增发的本地代币，04|**预置条件**`"发起钱包有可增发的本地代币；正确的发起钱包和秘钥；正确的接收钱包地址；有效的交易额；"`<br><br>**输入内容**`fee为大于发起钱包可增发的本地代币余额的整数`<br><br>**预期结果**`交易失败并返回相应提示信息`|
 |<a name="FCJT_sendTransaction_070580"></a>FCJT_sendTransaction<br>_070580|发起带无效fee的交易，可增发的本地代币，05|**预置条件**`"发起钱包有可增发的本地代币；正确的发起钱包和秘钥；正确的接收钱包地址；有效的交易额；"`<br><br>**输入内容**`fee为负数，比如-3.5、-555等`<br><br>**预期结果**`交易失败并返回相应提示信息`|
 |<a name="FCJT_sendTransaction_070590"></a>FCJT_sendTransaction<br>_070590|发起带无效fee的交易，可增发的本地代币，06|**预置条件**`"发起钱包有可增发的本地代币；正确的发起钱包和秘钥；正确的接收钱包地址；有效的交易额；"`<br><br>**输入内容**`fee为字符串`<br><br>**预期结果**`交易失败并返回相应提示信息`|
-|<a name="FCJT_sendTransaction_071010"></a>FCJT_sendTransaction<br>_071010|发行代币，可增发的本地代币，发行量为正整数|**预置条件**` `<br><br>**输入内容**`正确的发币参数，flags为196608，发行量为正整数，total_supply格式为“100”或“100/USD”`<br><br>**预期结果**`发行成功`|
+|<a name="FCJT_sendTransaction_071010"></a>FCJT_sendTransaction<br>_071010|发行代币，可增发的本地代币，发行量为正整数|**预置条件**` `<br><br>**输入内容**`正确的发币参数，flags为65536，发行量为正整数，total_supply格式为“100”或“100/USD”`<br><br>**预期结果**`发行成功`|
 |<a name="FCJT_sendTransaction_071020"></a>FCJT_sendTransaction<br>_071020|发行代币，可增发的本地代币，发行量为正小数，小数位数小于等于decimals|**预置条件**` `<br><br>**输入内容**`正确的发币参数，发行量为正小数，total_supply格式是"100.5/USD"，小数位数小于等于decimals，且USD与symbol一致`<br><br>**预期结果**`发行成功`|
 |<a name="FCJT_sendTransaction_071030"></a>FCJT_sendTransaction<br>_071030|发行代币，可增发的本地代币，发行量为正小数，小数位数大于decimals|**预置条件**` `<br><br>**输入内容**`正确的发币参数，发行量为正小数，total_supply格式是"100.5/USD"，小数位数大于decimals，但USD与symbol一致`<br><br>**预期结果**`发行失败，返回相应提示`|
 |<a name="FCJT_sendTransaction_071040"></a>FCJT_sendTransaction<br>_071040|发行代币，可增发的本地代币，发行量为负数|**预置条件**` `<br><br>**输入内容**`正确的发币参数，但是发行量是负数，total_supply格式为“-100”或“-100.5/USD”`<br><br>**预期结果**`发行失败，返回相应提示`|
