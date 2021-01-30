@@ -93,6 +93,8 @@
 
 157 **TecBLOCK_NUMBER_NOT_EXIST** ``The block number doesn't exist.``
 
+158 **TecNO_PARAMETER** ``No parameter.``
+
 	
 #### L Local error: -399 .. -300
 > Transaction errors, only valid during non-consensus processing.
