@@ -149,3 +149,6 @@
 
 2021.01.28: 0.5.4-dev, c7f86b8253d8858922fe8ed8c99547c1091cd329
   * 修复在某些情况下共识容易卡在prepare阶段的问题
+
+2021.02.01: 0.5.4-dev, 65d2d31769549d48c0d0c25ba0eb16616ac72e97
+  * enhancement [#163](https://github.com/caivega/ipfslib/issues/163)
