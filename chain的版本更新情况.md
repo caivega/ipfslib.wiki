@@ -153,5 +153,6 @@
 2021.02.01: 0.5.4-dev, 6b4858238af26334e68e2b4f634551a520945ae8
   * enhancement [#163](https://github.com/caivega/ipfslib/issues/163)
 
-2021.02.02: 0.5.4-dev, 5f35ae627660de5fcdc558220580c07e9d760eb3
-  * fixed the bugs, [#175](https://github.com/caivega/ipfslib/issues/175)
+2021.02.02: 0.5.4-dev, 95e57512b464d7595068a4dda3e2fe1cfae85d1b
+  * fixed the bugs, [#175](https://github.com/caivega/ipfslib/issues/175), [#177](https://github.com/caivega/ipfslib/issues/177)
+  * 修复非ECDSA私钥保存为ECDSA私钥导致非ECDSA帐户无法签署正确交易的问题
