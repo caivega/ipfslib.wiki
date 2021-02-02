@@ -152,3 +152,6 @@
 
 2021.02.01: 0.5.4-dev, 6b4858238af26334e68e2b4f634551a520945ae8
   * enhancement [#163](https://github.com/caivega/ipfslib/issues/163)
+
+2021.02.02: 0.5.4-dev, 5f35ae627660de5fcdc558220580c07e9d760eb3
+  * fixed the bugs, [#175](https://github.com/caivega/ipfslib/issues/175)
