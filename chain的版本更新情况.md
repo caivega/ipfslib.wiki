@@ -158,4 +158,4 @@
   * 修复非ECDSA私钥保存为ECDSA私钥导致非ECDSA帐户无法签署正确交易的问题
 
 2021.02.03: 0.5.4-dev, 81703d5853ddae53462288d8ad202510a6d30e9b
-  * enhancement [#178](https://github.com/caivega/ipfslib/issues/178), bug [#177](https://github.com/caivega/ipfslib/issues/177), [#179](https://github.com/caivega/ipfslib/issues/179)
+  * bug [#177](https://github.com/caivega/ipfslib/issues/177), [#179](https://github.com/caivega/ipfslib/issues/179)
