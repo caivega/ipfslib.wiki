@@ -159,3 +159,7 @@
 
 2021.02.03: 0.5.4-dev, 81703d5853ddae53462288d8ad202510a6d30e9b
   * bug [#177](https://github.com/caivega/ipfslib/issues/177), [#179](https://github.com/caivega/ipfslib/issues/179)
+
+2021.02.04: 0.5.4-dev, 37b2e5247195c3f892ba503d112b74f3d75a7631
+  * fixed the bugs, [#180](https://github.com/caivega/ipfslib/issues/180)
+  * enhancement [#178](https://github.com/caivega/ipfslib/issues/178), update [#163](https://github.com/caivega/ipfslib/issues/163)
