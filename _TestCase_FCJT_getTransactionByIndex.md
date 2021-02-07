@@ -6,4 +6,4 @@
 |<a name="FCJT_getTransactionByIndex_000040"></a>FCJT_getTransactionB<br>yIndex_000040|无效的地址参数_02|**预置条件**`无`<br><br>**输入内容**`地址长度没问题且以j开头，但是一个不存在没被使用过的地址`<br><br>**预期结果**`返回相应的提示信息`|
 |<a name="FCJT_getTransactionByIndex_000050"></a>FCJT_getTransactionB<br>yIndex_000050|有效的地址和索引参数，full参数为true|**预置条件**`无`<br><br>**输入内容**`查询有效的地址和索引参数，带full参数且full参数为true`<br><br>**预期结果**`返回正确的交易信息和meta信息`|
 |<a name="FCJT_getTransactionByIndex_000060"></a>FCJT_getTransactionB<br>yIndex_000060|有效的地址和索引参数，full参数为false|**预置条件**`无`<br><br>**输入内容**`查询有效的地址和索引参数，带full参数且full参数为false`<br><br>**预期结果**`返回正确的交易信息，但是不返回meta信息`|
-|<a name="FCJT_getTransactionByIndex_000070"></a>FCJT_getTransactionB<br>yIndex_000070|有效的地址和索引参数，错误的full参数名称e|**预置条件**`无`<br><br>**输入内容**`查询有效的地址和索引参数，错误的full参数名称，比如"fuuulll": false`<br><br>**预期结果**`返回相应的提示信息`|
+|<a name="FCJT_getTransactionByIndex_000070"></a>FCJT_getTransactionB<br>yIndex_000070|有效的地址和索引参数，错误的full参数名称|**预置条件**`无`<br><br>**输入内容**`查询有效的地址和索引参数，错误的full参数名称，比如"fuuulll": false`<br><br>**预期结果**`返回相应的提示信息`|
