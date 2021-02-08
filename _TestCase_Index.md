@@ -36,6 +36,7 @@
 * [FCJT_sendTransaction_既可增发又可销毁的本地代币](./_TestCase_FCJT_sendTransaction_既可增发又可销毁的本地代币)
 * [FCJT_sendTransaction_sequence](./_TestCase_FCJT_sendTransaction_sequence)
 * [FCJT_sendTransaction_参数数组](./_TestCase_FCJT_sendTransaction_paramArray)
+* [FCJT_batch](./_TestCase_FCJT_batch)
 * [FCJT_version](./_TestCase_FCJT_version)
 * [FCJT_createAccount](./_TestCase_FCJT_createAccount)
 * [FCJT_createWallet](./_TestCase_FCJT_createWallet)
