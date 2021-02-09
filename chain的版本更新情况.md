@@ -167,5 +167,5 @@
 2021.02.07: 0.5.4-dev, db1bf99761871c1bbe1b67e2bd6286eba58177fc
   * fixed the bugs, [#181](https://github.com/caivega/ipfslib/issues/181)
 
-2021.02.08：0.5.4-dev, 66f82228b3003001cb4f134e1240b58413ddf3d4
+2021.02.08：0.5.4-dev, f080e8c2b57b52cabd3cef2718439ab6305d3f46
   * fixed the bugs, [#182](https://github.com/caivega/ipfslib/issues/182), [#183](https://github.com/caivega/ipfslib/issues/183)
