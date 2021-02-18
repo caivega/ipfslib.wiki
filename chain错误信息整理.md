@@ -162,7 +162,7 @@
 
 -285 **TemBAD_SEND_NATIVE_PATHS** ``Malformed: Paths are not allowed for NATIVE to NATIVE.``
 
--284 **TemBAD_SEQUENCE** ``Malformed: Sequence is not in the past.``
+-284 **TemBAD_SEQUENCE** ``Malformed: Bad sequence.``
 
 -283 **TemBAD_SIGNATURE** ``Malformed: Bad signature.``
 
