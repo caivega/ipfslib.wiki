@@ -172,4 +172,7 @@
 
 2021.02.18: 0.6.4-dev, f79a420c94324f0e122b265a2e7be26573c78249
   * fixed the bugs, [#185](https://github.com/caivega/ipfslib/issues/185), [#186](https://github.com/caivega/ipfslib/issues/186), [#187](https://github.com/caivega/ipfslib/issues/187), [#188](https://github.com/caivega/ipfslib/issues/188)
-  * 添加root_hash字段到帐本中
+  * 添加root_hash字段到帐本
+
+2021.02.19: 0.6.4-dev, f7e55b80f0db1c81cea34c7aa10746995623eeb4
+  * 修复压测中出现缓冲池满导致没办法进入共识状态的问题
