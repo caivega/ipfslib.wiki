@@ -176,3 +176,4 @@
 
 2021.02.19: 0.6.4-dev, 296452520315a8b88ae584f9dbaf97df72b56c7e
   * 修复压测中出现缓冲池满导致没办法进入共识状态的问题
+  * fixed the bugs, [#189](https://github.com/caivega/ipfslib/issues/189)
