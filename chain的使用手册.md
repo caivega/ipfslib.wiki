@@ -1,6 +1,3 @@
-    
-Edit mode: 
-Markdown
 ## 连接方法
 ### RPC
 命令行参数
@@ -24,6 +21,16 @@ URL: ws://{wsaddr}:{wsport}/v1/jsonrpc
 URL: ws://{wsaddr}:{wsport}/v1/subscribe
 
 注：两者功能一致，推荐发送命令使用/v1/jsonrpc, 订阅区块等信息使用/v1/subscribe
+
+## 管理方法
+
+### Manage RPC
+命令行参数
+  * -manage 启动rpc服务，默认为false，不启动manage服务
+  * -manageaddr 设置manage服务的地址，默认为"localhost"
+  * -manageport 设置manage服务的端口，默认为7045
+
+## 常用命令行参数
 
 ### 指定底层币
 
