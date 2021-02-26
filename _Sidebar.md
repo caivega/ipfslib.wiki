@@ -3,6 +3,7 @@
 * [Home](./Home)
 * [chain的JSON_RPC手册](./chain的JSON_RPC手册)
 * [chain的使用手册](./chain的使用手册)
+* [chain的管理相关的JSON_RPC手册](./chain的manage相关JSON_RPC手册)
 * [chain的版本更新情况](./chain的版本更新情况)
 * [测试用例目录](./_TestCase_Index)
 * [测试用例更新维护注意事项](./测试用例更新维护注意事项)
