@@ -13,3 +13,4 @@
 * [ipfslib的JSON_RPC手册](./ipfslib的JSON_RPC手册)
 * [rpc请求及返回格式标准化描述](./rpc请求及返回格式标准化描述)
 * [TODO LIST](./TODO-LIST)
+* [chain的manage相关JSON_RPC手册](./chain的manage相关JSON_RPC手册)
