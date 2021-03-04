@@ -25,6 +25,7 @@
 * [INTR_SendIssue](./_TestCase_INTR_SendIssue)
 
 ## 接口功能测试_jt
+* [FCJTM_peers](./_TestCase_FCJTM_peers)
 * [FCJT_sendTransaction_转账](./_TestCase_FCJT_sendTransaction_转账)
 * [FCJT_sendTransaction_不可增发不可销毁的全局代币](./_TestCase_FCJT_sendTransaction_不可增发不可销毁的全局代币)
 * [FCJT_sendTransaction_可增发的全局代币](./_TestCase_FCJT_sendTransaction_可增发的全局代币)
